@@ -1,0 +1,4254 @@
+<html lang="en"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UMP Manual</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/7.0.0/normalize.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.12.0/styles/github-gist.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.10/styles/monokai-sublime.min.css" media="(prefers-color-scheme: dark)">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto Mono&amp;display=swap">
+    <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+    <link rel="stylesheet" href="../css/toc.css">
+    <link rel="stylesheet" href="../css/toc_dark.css" media="(prefers-color-scheme: dark)">
+    <link rel="stylesheet" href="../css/manual.css">
+  <input type="hidden" id="_o_dbjbempljhcmhlfpfacalomonjpalpko" data-inspect-config="7"><script type="text/javascript" src="chrome-extension://dbjbempljhcmhlfpfacalomonjpalpko/scripts/inspector.js"></script><script src="//vip.chps-api.fc2.com/apis/footer/?ver=1&amp;url=https%3A%2F%2Fpipiraworld.web.fc2.com%2Fump%2Fmanual%2Fen.html%23April-Features&amp;service=0&amp;r=56416964335" charset="UTF-8" async=""></script><style data-id="immersive-translate-input-injected-css">.immersive-translate-input {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  bottom: 0;
+  z-index: 2147483647;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.immersive-translate-attach-loading::after {
+  content: " ";
+
+  --loading-color: #f78fb6;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  display: block;
+  margin: 12px auto;
+  position: relative;
+  color: white;
+  left: -100px;
+  box-sizing: border-box;
+  animation: immersiveTranslateShadowRolling 1.5s linear infinite;
+
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-2000%, -50%);
+  z-index: 100;
+}
+
+.immersive-translate-loading-spinner {
+  vertical-align: middle !important;
+  width: 10px !important;
+  height: 10px !important;
+  display: inline-block !important;
+  margin: 0 4px !important;
+  border: 2px rgba(221, 244, 255, 0.6) solid !important;
+  border-top: 2px rgba(0, 0, 0, 0.375) solid !important;
+  border-left: 2px rgba(0, 0, 0, 0.375) solid !important;
+  border-radius: 50% !important;
+  padding: 0 !important;
+  -webkit-animation: immersive-translate-loading-animation 0.6s infinite linear !important;
+  animation: immersive-translate-loading-animation 0.6s infinite linear !important;
+}
+
+@-webkit-keyframes immersive-translate-loading-animation {
+  from {
+    -webkit-transform: rotate(0deg);
+  }
+
+  to {
+    -webkit-transform: rotate(359deg);
+  }
+}
+
+@keyframes immersive-translate-loading-animation {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(359deg);
+  }
+}
+
+.immersive-translate-input-loading {
+  --loading-color: #f78fb6;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  display: block;
+  margin: 12px auto;
+  position: relative;
+  color: white;
+  left: -100px;
+  box-sizing: border-box;
+  animation: immersiveTranslateShadowRolling 1.5s linear infinite;
+}
+
+@keyframes immersiveTranslateShadowRolling {
+  0% {
+    box-shadow: 0px 0 rgba(255, 255, 255, 0), 0px 0 rgba(255, 255, 255, 0),
+      0px 0 rgba(255, 255, 255, 0), 0px 0 rgba(255, 255, 255, 0);
+  }
+
+  12% {
+    box-shadow: 100px 0 var(--loading-color), 0px 0 rgba(255, 255, 255, 0),
+      0px 0 rgba(255, 255, 255, 0), 0px 0 rgba(255, 255, 255, 0);
+  }
+
+  25% {
+    box-shadow: 110px 0 var(--loading-color), 100px 0 var(--loading-color),
+      0px 0 rgba(255, 255, 255, 0), 0px 0 rgba(255, 255, 255, 0);
+  }
+
+  36% {
+    box-shadow: 120px 0 var(--loading-color), 110px 0 var(--loading-color),
+      100px 0 var(--loading-color), 0px 0 rgba(255, 255, 255, 0);
+  }
+
+  50% {
+    box-shadow: 130px 0 var(--loading-color), 120px 0 var(--loading-color),
+      110px 0 var(--loading-color), 100px 0 var(--loading-color);
+  }
+
+  62% {
+    box-shadow: 200px 0 rgba(255, 255, 255, 0), 130px 0 var(--loading-color),
+      120px 0 var(--loading-color), 110px 0 var(--loading-color);
+  }
+
+  75% {
+    box-shadow: 200px 0 rgba(255, 255, 255, 0), 200px 0 rgba(255, 255, 255, 0),
+      130px 0 var(--loading-color), 120px 0 var(--loading-color);
+  }
+
+  87% {
+    box-shadow: 200px 0 rgba(255, 255, 255, 0), 200px 0 rgba(255, 255, 255, 0),
+      200px 0 rgba(255, 255, 255, 0), 130px 0 var(--loading-color);
+  }
+
+  100% {
+    box-shadow: 200px 0 rgba(255, 255, 255, 0), 200px 0 rgba(255, 255, 255, 0),
+      200px 0 rgba(255, 255, 255, 0), 200px 0 rgba(255, 255, 255, 0);
+  }
+}
+
+.immersive-translate-modal {
+  position: fixed;
+  z-index: 2147483647;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgb(0, 0, 0);
+  background-color: rgba(0, 0, 0, 0.4);
+  font-size: 15px;
+}
+
+.immersive-translate-modal-content {
+  background-color: #fefefe;
+  margin: 10% auto;
+  padding: 40px 24px 24px;
+  border-radius: 12px;
+  width: 350px;
+  font-family: system-ui, -apple-system, "Segoe UI", "Roboto", "Ubuntu",
+    "Cantarell", "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
+    "Segoe UI Symbol", "Noto Color Emoji";
+  position: relative;
+}
+
+@media screen and (max-width: 768px) {
+  .immersive-translate-modal-content {
+    margin: 25% auto !important;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .immersive-translate-modal-content {
+    width: 80vw !important;
+    margin: 20vh auto !important;
+    padding: 20px 12px 12px !important;
+  }
+
+  .immersive-translate-modal-title {
+    font-size: 14px !important;
+  }
+
+  .immersive-translate-modal-body {
+    font-size: 13px !important;
+    max-height: 60vh !important;
+  }
+
+  .immersive-translate-btn {
+    font-size: 13px !important;
+    padding: 8px 16px !important;
+    margin: 0 4px !important;
+  }
+
+  .immersive-translate-modal-footer {
+    gap: 6px !important;
+    margin-top: 16px !important;
+  }
+}
+
+.immersive-translate-modal .immersive-translate-modal-content-in-input {
+  max-width: 500px;
+}
+.immersive-translate-modal-content-in-input .immersive-translate-modal-body {
+  text-align: left;
+  max-height: unset;
+}
+
+.immersive-translate-modal-title {
+  text-align: center;
+  font-size: 16px;
+  font-weight: 700;
+  color: #333333;
+}
+
+.immersive-translate-modal-body {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 400;
+  color: #333333;
+  margin-top: 24px;
+}
+
+@media screen and (max-width: 768px) {
+  .immersive-translate-modal-body {
+    max-height: 250px;
+    overflow-y: auto;
+  }
+}
+
+.immersive-translate-close {
+  color: #666666;
+  position: absolute;
+  right: 16px;
+  top: 16px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.immersive-translate-close:hover,
+.immersive-translate-close:focus {
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.immersive-translate-modal-footer {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 24px;
+}
+
+.immersive-translate-btn {
+  width: fit-content;
+  color: #fff;
+  background-color: #ea4c89;
+  border: none;
+  font-size: 14px;
+  margin: 0 8px;
+  padding: 9px 30px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.immersive-translate-btn-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.immersive-translate-btn:hover {
+  background-color: #f082ac;
+}
+.immersive-translate-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.immersive-translate-btn:disabled:hover {
+  background-color: #ea4c89;
+}
+
+.immersive-translate-link-btn {
+  background-color: transparent;
+  color: #ea4c89;
+  border: none;
+  cursor: pointer;
+  height: 30px;
+  line-height: 30px;
+}
+
+.immersive-translate-cancel-btn {
+  /* gray color */
+  background-color: rgb(89, 107, 120);
+}
+
+.immersive-translate-cancel-btn:hover {
+  background-color: hsl(205, 20%, 32%);
+}
+
+.immersive-translate-action-btn {
+  background-color: transparent;
+  color: #ea4c89;
+  border: 1px solid #ea4c89;
+}
+
+.immersive-translate-btn svg {
+  margin-right: 5px;
+}
+
+.immersive-translate-link {
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-drag: none;
+  text-decoration: none;
+  color: #ea4c89;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0.1);
+}
+
+.immersive-translate-primary-link {
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-drag: none;
+  text-decoration: none;
+  color: #ea4c89;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0.1);
+}
+
+.immersive-translate-modal input[type="radio"] {
+  margin: 0 6px;
+  cursor: pointer;
+}
+
+.immersive-translate-modal label {
+  cursor: pointer;
+}
+
+.immersive-translate-close-action {
+  position: absolute;
+  top: 2px;
+  right: 0px;
+  cursor: pointer;
+}
+
+.imt-primary-button {
+  display: flex;
+  padding: 12px 80px;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  border-radius: 8px;
+  background: #ea4c89;
+  color: #fff;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 24px;
+  border: none;
+  cursor: pointer;
+}
+
+.imt-retry-text {
+  color: #999;
+  text-align: center;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 21px;
+  cursor: pointer;
+}
+
+.imt-action-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.imt-modal-content-text {
+  text-align: left;
+  color: #333;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+}
+
+.imt-linear-gradient-text {
+  background: linear-gradient(90deg, #00a6ff 0%, #c369ff 52.4%, #ff4590 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.imt-flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.imt-linear-black-btn {
+  border-radius: 50px;
+  background: linear-gradient(66deg, #222 19%, #696969 94.25%);
+  height: 48px;
+  width: 100%;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  justify-content: center;
+}
+</style><style type="text/css">.hljs-ln{border-collapse:collapse}.hljs-ln td{padding:0}.hljs-ln-n:before{content:attr(data-line-number)}</style><style type="text/css">.src-service-contentScript-browser-contentScript-contentScript__toolFrame--2uksu {
+  position: fixed !important;
+  right: 0 !important;
+  top: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  z-index: 2147483646 !important;
+  border: none !important;
+}
+.src-service-contentScript-browser-contentScript-contentScript__web-clipper-loading-box--fHTwh {
+  position: fixed;
+  right: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2147483646;
+  border: none;
+}
+.src-service-contentScript-browser-contentScript-contentScript__web-clipper-loading-box--fHTwh .web-clipper-loading {
+  position: fixed;
+  right: 10px;
+  top: 10px;
+  box-shadow: rgba(0, 0, 0, 0.2) 0px 0px 12px 0px;
+  background: white;
+  width: 324px;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.src-service-contentScript-browser-contentScript-contentScript__web-clipper-loading-box--fHTwh .web-clipper-loading .line {
+  animation: src-service-contentScript-browser-contentScript-contentScript__expand--31ZFO 1s ease-in-out infinite;
+  border-radius: 10px;
+  display: inline-block;
+  transform-origin: center center;
+  margin: 0 3px;
+  width: 1px;
+  height: 25px;
+}
+.src-service-contentScript-browser-contentScript-contentScript__web-clipper-loading-box--fHTwh .web-clipper-loading .line:nth-child(1) {
+  background: #27ae60;
+}
+.src-service-contentScript-browser-contentScript-contentScript__web-clipper-loading-box--fHTwh .web-clipper-loading .line:nth-child(2) {
+  animation-delay: 180ms;
+  background: #f1c40f;
+}
+.src-service-contentScript-browser-contentScript-contentScript__web-clipper-loading-box--fHTwh .web-clipper-loading .line:nth-child(3) {
+  animation-delay: 360ms;
+  background: #e67e22;
+}
+.src-service-contentScript-browser-contentScript-contentScript__web-clipper-loading-box--fHTwh .web-clipper-loading .line:nth-child(4) {
+  animation-delay: 540ms;
+  background: #2980b9;
+}
+@keyframes src-service-contentScript-browser-contentScript-contentScript__expand--31ZFO {
+  0% {
+    transform: scale(1);
+  }
+  25% {
+    transform: scale(2);
+  }
+}
+</style><style type="text/css">#index_crossLine__2WHMH {
+  position: fixed;
+  height: 100%;
+  width: 100%;
+  z-index: 2147483645;
+}
+#index_crossLine__2WHMH::before {
+  border: none;
+  content: '';
+  height: 100%;
+  position: absolute;
+  width: 100%;
+  z-index: 2147483645;
+  border-right: 1px solid red;
+  border-bottom: 1px solid red;
+  left: -100%;
+  top: -100%;
+}
+#index_crossLine__2WHMH::after {
+  border: none;
+  content: '';
+  height: 100%;
+  position: absolute;
+  width: 100%;
+  z-index: 2147483645;
+  border-top: 1px solid red;
+  border-left: 1px solid red;
+  left: 0;
+  top: 0;
+}
+#index_selectArea__2G3Z3 {
+  border: 1px solid red;
+  position: fixed;
+  z-index: 2147483645;
+}
+</style><style type="text/css">.index_highlightSelector__-qiHd {
+  background-color: #fafafa !important;
+  outline: 3px dashed #1976d2 !important;
+  opacity: 0.8 !important;
+  cursor: pointer !important;
+  transition: opacity 0.5s ease !important;
+}
+</style></head>
+  <body>
+    <div id="content">
+      <h1 id="UMP-Manual" class="heading"><a class="link" href="#UMP-Manual">The UMP Manual</a></h1>
+      <div class="leftright">
+        <p><b>16.1</b> edition for UMP version <b>1.7.2</b></p>
+        <p>February 4, 2026</p>
+      </div>
+      <!-- ■■ BEGIN UMP MANUAL ■■ -->
+      <p>Basics, tips, and answers for recently asked questions. You can now <a href="#Tutorials">find right section by purpose</a>. Suggestions will be appreciated at UMP Discord server! <small style="color: #fcfcfc;">My English sucks. Really. Please correct.</small></p>
+      <h2 id="What-is-UMP" data-alt-ids="What-is-UMP" class="heading highlighted"><a class="link" href="#What-is-UMP">What is UMP?</a></h2>
+      <p>UMP (Ultralight MIDIPlayer, 超軽量MIDIプレイヤー, [tʃoːkeirjoː.midi.pureijaː]<sup><a href="#note-1">*1</a></sup>) is literally ultra lightweight (hopefully) and versatile MIDI player to help making MIDI videos, featuring no-lag video rendering, note counter, clean GUI and more.</p>
+
+      <h2 id="Quick-Start" data-alt-ids="Getting-Started" class="heading"><a class="link" href="#Quick-Start">Quick Start</a></h2>
+      <div class="steps">
+        <div class="step">
+          <h3 id="Quick-Start/Requirements" data-alt-ids="Requirements" class="heading"><a class="link" href="#Quick-Start/Requirements">Get a Decent PC</a></h3>
+          <p>UMP should run smoothly on a PC with:</p>
+          <ul>
+            <li>Multi-core, 2GHz or faster CPU</li>
+            <li>A graphics card</li>
+            <li>1GB or more free memory</li>
+            <li>Any desktop OS (Windows recommended)</li>
+          </ul>
+          <p class="note yellow">Operating systems other than Windows may have poor MIDI capabilities, which can cause problems such as some MIDI devices not being recognized, intense audio desync, or lower audio quality. Other than that, UMP features will work flawlessly on any systems.</p>
+        </div>
+        <div class="step">
+          <h3 id="Quick-Start/Java" class="heading"><a class="link" href="#Quick-Start/Java">Install Java</a></h3>
+          <p>Download the <b>Java 8</b> installer from <a href="https://www.java.com/ja/download/manual.jsp">Java download page</a> and run it.</p>
+          <p>Install Java that works best for your computer. Some examples: for 64-bit Windows, choose the one that is clearly marked 64-bit; for Apple Silicon Macs, look for "aarch64" or "arm64". Chosing wrong Java may impact performance and affect how many notes UMP can load.</p>
+          <p>Java can also be installed through package managers such as <a href="https://winget.run/pkg/Oracle/JavaRuntimeEnvironment">winget</a>, <a href="https://packages.ubuntu.com/noble/openjdk-8-jre">apt</a>, or <a href="https://archlinux.org/packages/extra/x86_64/jre8-openjdk/">pacman</a>.</p>
+          <figure>
+            <img src="./images/oraclejava.png">
+            <figcaption>Links for Windows installers.</figcaption>
+          </figure>
+        </div>
+        <div class="step">
+          <h3 id="Quick-Start/MIDI-Device" data-alt-ids="Quick-Start/Synth" class="heading"><a class="link" href="#Quick-Start/MIDI-Device">Get a MIDI Device Working</a></h3>
+          <p>A <b>MIDI OUT device</b> is required to hear MIDIs. If you just want to see MIDIs, this step is optional.</p>
+          <p>If you don't have a physical MIDI device, or want to play MIDIs with extreme amount of notes, install a <b>virtual MIDI device</b> for better performance.</p>
+          <h4>Recommended Virtual MIDI Devices</h4>
+          <div class="table-container">
+            <table class="comparison-table">
+              <tbody><tr>
+                <th>Device</th>
+                <th>Platform</th>
+                <th>Ease of use</th>
+                <th class="mark">Best performance</th>
+              </tr>
+              <tr>
+                <td><a href="https://github.com/KeppySoftware/OmniMIDI/releases">OmniMIDI</a></td>
+                <td>Windows</td>
+                <td>Professional</td>
+                <td class="mark">👑</td>
+              </tr>
+              <tr>
+                <td><a href="https://coolsoft.altervista.org/en/virtualmidisynth">VirtualMIDISynth</a></td>
+                <td>Windows</td>
+                <td>Intermediate</td>
+                <td class="mark">-</td>
+              </tr>
+            </tbody></table>
+          </div>
+          <h4>Soundfonts</h4>
+          <p>Many virtual MIDI devices also require a <b>soundfont</b> to actually output sound. You can find <a href="https://google.com/search?q=piano+soundfont+free">a ton of them on the internet</a>. Grab some and configure your virtual MIDI device.</p>
+          <div class="note green">Refer to the documentation of your virtual MIDI device for instructions on setting up the soundfont.</div>
+        </div>
+        <div class="step">
+          <h3 id="Quick-Start/Install" class="heading"><a class="link" href="#Quick-Start/Install">Install UMP</a></h3>
+          <p>Download UMP from <a href="../">the main page</a> and unzip it to empty folder. Done!</p>
+          <figure>
+            <img src="./images/file_structure.png">
+            <figcaption>The UMP Folder. Some folders will be automatically created when starting UMP.</figcaption>
+          </figure>
+        </div>
+        <div class="step">
+          <h3 id="Quick-Start/Start" data-alt-ids="Quick-Start/Play-a-MIDI" class="heading"><a class="link" href="#Quick-Start/Start">Play a MIDI</a></h3>
+          <ol>
+            <li>
+              <p>Start UMP by opening <code>MIDIPlayer.bat</code> file on Windows, or by running the command on other systems.</p>
+              <div class="code-name">Terminal</div>
+              <pre><code class="shell hljs"><span class="hljs-meta">$</span><span class="bash"> <span class="hljs-built_in">cd</span> your_ump_folder</span>
+<span class="hljs-meta">$</span><span class="bash"> java -jar MIDIPlayer.jar</span></code></pre>
+            </li>
+            <li>Select the MIDI device you've installed.</li>
+            <li>Select [File] -&gt; [Open] in the menu bar, or drop a <code>.mid</code> file onto the UMP window.</li>
+            <li>Now you have your MIDI playing. Nice.</li>
+          </ol>
+          <!-- WIP
+          <h4>Other OSes + Wine</h4>
+          <div class="code-name">Terminal</div>
+          <pre><code class="shell">$ wineconsole MIDIPlayerWine.bat [MIDI file path]
+## or
+$ wine cmd /c MIDIPlayerWine.bat [MIDI file path]</code></pre>
+          -->
+        </div>
+        <div class="step no-line">
+          <h3 id="Quick-Start/Next-Steps" data-alt-ids="Next-Steps" class="heading"><a class="link" href="#Quick-Start/Next-Steps">Next Steps</a></h3>
+          <ul>
+            <li>If you're on Windows 10 or later, don't forget to <a href="#Tutorials/Apply-WinMM-Patch">patch Java</a>. It may dramatically reduce audio desync while playing Black MIDIs.</li>
+            <li>Know <a href="#Tutorials/Memory-Allocation">how to change how much memory UMP can use</a>, so you can open larger MIDIs.</li>
+            <li>Explore and play around with the menu bar.</li>
+            <li>Have a look at many options hidden deep in the <a href="#Config">Config</a> file, so you can customize UMP even more.</li>
+            <li>By the way we also have some <a href="#Tutorials">Tutorials</a>.</li>
+          </ul>
+        </div>
+        <div class="step no-line" style="counter-set: step 9;">
+          <h3 id="Quick-Start/Uninstallation" data-alt-ids="Uninstallation" class="heading"><a class="link" href="#Quick-Start/Uninstallation">Uninstall UMP</a></h3>
+          <p>Delete UMP folder. Easy!</p>
+          <div class="note green">In case you're wondering: UMP doesn't alter system settings nor registry, so deleting UMP folder is really it.</div>
+        </div>
+      </div>
+      <!-- WIP
+      <h3. id="Wine-Setup">Wine Setup <span class="badge small red">Non-Windows</span></h3>
+      <p>UMP works just fine on all supported OSes, but if Wine supports your OS, you can use OmniMIDI by running UMP through Wine!</p>
+      <ol>
+        <li>Install <a href="https://wiki.winehq.org/Download">Wine</a> if you haven't.</li>
+        <li>
+          Download <a href="https://www.java.com/en/download/windows-64bit.jsp">Java 8 runtime for Windows 64-bit</a>. Remember the update number in download page.
+          <figure>
+            <img src="./images/java_update_number.png" />
+          </figure>
+        </li>
+        <li>
+          Install Java. If you see error or warnings in terminal, ignore them for now.
+          <div class="code-name">Terminal</div>
+          <pre><code class="shell">$ WINEPREFIX="$HOME/prefix64" WINEARCH=win64 wine wineboot
+$ wine jresetup.exe /s</code></pre>
+        </li>
+        <li>
+          Install <a href="https://github.com/KeppySoftware/OmniMIDI/releases">OmniMIDI</a> if you haven't. This might take really long time, so have some tea and wait.
+          <div class="code-name">Terminal</div>
+          <pre><code class="shell">$ wine OmniMIDISetup.exe</code></pre>
+        </li>
+        <li>
+          After installing UMP, open <code>MIDIPlayerWine.bat</code> in text editor and change number in line 6 to Java update number from step 2.
+          <div class="code-name">MIDIPlayerWine.bat</div>
+          <pre><code class="dos line-numbers" data-first-line="6">set JRE_UPDATE=<b>201</b></code></pre>
+        </li>
+      </ol> -->
+      
+      <h2 id="Launcher" data-alt-ids="Batch-File" class="heading"><a class="link" href="#Launcher">The UMP Launcher</a></h2>
+      <p>The UMP Launcher is a simple batch file (<code>MIDIPlayer.bat</code>) to start UMP on Windows. The UMP Launcher can be edited in text editor for customization.</p>
+      <h3 id="Launcher/Options" class="heading"><a class="link" href="#Launcher/Options">Options</a></h3>
+      <p>Options starts at line 5. Option name and value is separated by an equal sign (=) with no spaces around.</p>
+      <div class="code-name">MIDIPlayer.bat</div>
+      <pre><code class="dos line-numbers hljs" data-first-line="5"><table class="hljs-ln"><tbody><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="5"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-built_in">set</span> INITIAL_MEMORY=<span class="hljs-number">2</span>G</div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="6"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-built_in">set</span> MAX_MEMORY=<span class="hljs-number">2</span>G</div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="7"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-built_in">set</span> JVM_ARGS=-XX:+UseG1GC</div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="8"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-built_in">set</span> UMP_OPTIONS=</div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="9"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-built_in">set</span> PAUSE_AFTER_EXIT=false</div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="10"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-built_in">set</span> CRASH_ON_OUT_OF_MEMORY=true</div></td></tr></tbody></table></code></pre>
+      <dl>
+        <dt id="Launcher/Options/INITIAL_MEMORY" class="notranslate mono">INITIAL_MEMORY
+        </dt><dd>
+          <p><b>Default</b>: <code>2G</code></p>
+          <p></p><p>Initial amount of memory UMP can use. Increase this to open larger MIDI files.</p><p></p>
+        </dd>
+        <dt id="Launcher/Options/MAX_MEMORY" class="notranslate mono">MAX_MEMORY
+        </dt><dd>
+          <p><b>Default</b>: <code>2G</code></p>
+          <p></p><p>Maximum amount of memory UMP can use. Increase this to open larger MIDI files.</p><p></p>
+        </dd>
+        <dt id="Launcher/Options/JVM_ARGS" class="notranslate mono">JVM_ARGS
+        </dt><dd>
+          <p><b>Default:</b> <code>-XX:+UseG1GC</code></p>
+          <p></p><p>Additional JVM arguments, separated by space.</p><p></p>
+        </dd>
+        <dt id="Launcher/Options/UMP_OPTIONS" class="notranslate mono">UMP_OPTIONS
+        </dt><dd>
+          <p><b>Default</b>: (none)</p>
+          <p></p><p>Additional <a href="#Command-Line-Usage/UMP-Options">UMP options</a>, separated by space.</p><p></p>
+        </dd>
+        <dt id="Launcher/Options/PAUSE_AFTER_EXIT" class="notranslate mono">PAUSE_AFTER_EXIT
+        </dt><dd>
+          <p><b>Default:</b> <code>false</code></p>
+          <p></p><p>If set to <code>true</code>, the Launcher window will stay open until any key is pressed. When UMP is closed abnormally, window stays open regardless of this option.</p><p></p>
+        </dd>
+        <dt id="Launcher/Options/CRASH_ON_OUT_OF_MEMORY" class="notranslate mono">CRASH_ON_OUT_OF_MEMORY
+        </dt><dd>
+          <p><b>Default</b>: <code>true</code></p>
+          <p></p><p>If set to <code>true</code>, a JVM argument <code>-XX:+ExitOnOutOfMemoryError</code> will be added, which makes UMP crash immediately when running out of memory. When set to other value, you might be able to save config and gracefully exit as UMP stays open.</p><p></p>
+        </dd>
+      </dl>
+      
+      <h2 id="Command-Line-Usage" class="heading"><a class="link" href="#Command-Line-Usage">Command Line Usage</a></h2>
+      <div class="note yellow">This section is for people who don't use or want to customize <a href="#Launcher">the Launcher</a>.</div>
+      <h3>Syntax</h3>
+      <pre class="no-highlight"><code>java [JVM options] -jar MIDIPlayer.jar [UMP options] [[--] &lt;MIDI file&gt;]</code></pre>
+      <h3 id="Command-Line-Usage/JVM-Options" data-alt-ids="JVM-Arguments/Frequently-Used-Options Frequently-Used-Options" class="heading"><a class="link" href="#Command-Line-Usage/JVM-Options">JVM Options</a></h3>
+      <p>JVM options are not part of UMP and we'll only cover the most commonly used options. Run <code>java -help</code> for more information.</p>
+      <dl>
+        <dt class="notranslate mono">-Xms&lt;size&gt;, -Xmx&lt;size&gt;</dt>
+        <dd>
+          <p><b>Example:</b> <code>-Xms1560M -Xmx8G</code> (1.5GB initial, 8GB max)</p>
+          <p>Initial and maximum amount of memory that program (UMP) can use. Size can have letter M or G at the end for megabytes or gigabytes. Increase this to open larger MIDI files.</p>
+        </dd>
+        <dt class="notranslate mono">-XX:+UseG1GC</dt>
+        <dd>
+          <p><b>Example:</b> <code>-XX:+UseG1GC</code></p>
+          <p>Use Garbage first garbage collector (G1GC), which is probably the fastest. For more info about GC, ask <a href="https://en.wikipedia.org/wiki/Garbage_collection_(computer_science)">Wikipedia Senpai</a>.</p>
+        </dd>
+      </dl>
+      <h3 id="Command-Line-Usage/UMP-Options" class="heading"><a class="link" href="#Command-Line-Usage/UMP-Options">UMP Options</a></h3>
+      <dl>
+        <dt class="notranslate mono">--no-april</dt>
+        <dd>Prevent <a href="#April-Features">special features</a> from being enabled during April 1st and April 3rd JST.</dd>
+        <dt class="notranslate mono">-h, --help</dt>
+        <dd>Display command line usage and exit.</dd>
+        <dt class="notranslate mono">--version</dt>
+        <dd>Display UMP version and exit.</dd>
+        <dt class="notranslate mono">[--] &lt;MIDI file&gt;</dt>
+        <dd>Play MIDI file when UMP is ready. Path can be prefixed with <code>--</code> to separate it from options when necessary.</dd>
+      </dl>
+
+      <h2 id="Renderers" class="heading"><a class="link" href="#Renderers">Renderers</a></h2>
+      <div class="columns">
+        <div>
+          <h3 id="Renderers/DefaultMIDIRenderer" data-alt-ids="DefaultMIDIRenderer" class="notranslate heading"><a class="link" href="#Renderers/DefaultMIDIRenderer">DefaultMIDIRenderer</a></h3>
+          <p>It's default...</p>
+        </div>
+        <figure>
+          <video src="./videos/seiro.webm" muted="" playsinline="" controls="" preload="metadata"></video>
+        </figure>
+      </div>
+      <div class="columns">
+        <div>
+          <h3 id="Renderers/TickBasedDefaultMIDIRenderer" data-alt-ids="TickBasedDefaultMIDIRenderer" class="notranslate heading"><a class="link" href="#Renderers/TickBasedDefaultMIDIRenderer">TickBasedDefaultMIDIRenderer</a></h3>
+          <p>It's default... but render interval changes according to tempo. 120 BPM makes 1x note speed.</p>
+        </div>
+        <figure>
+          <video src="./videos/seiro_tick.webm" muted="" playsinline="" controls="" preload="metadata"></video>
+          <figcaption>Notes are moving faster according to 2x tempo at the end</figcaption>
+        </figure>
+      </div>
+      <div class="columns">
+        <div>
+          <h3 id="Renderers/KeyMIDIRenderer" data-alt-ids="KeyMIDIRenderer" class="notranslate heading"><a class="link" href="#Renderers/KeyMIDIRenderer">KeyMIDIRenderer</a></h3>
+          <p>Only displays keys pressed for each MIDI channel in single color. It doesn't use textures but color information from resource pack.</p>
+        </div>
+        <figure>
+          <video src="./videos/seiro_key.webm" muted="" playsinline="" controls="" preload="metadata"></video>
+        </figure>
+      </div>
+      <div class="columns">
+        <div>
+          <h3 id="Renderers/HorizontalMIDIRenderer" data-alt-ids="HorizontalMIDIRenderer" class="notranslate heading"><a class="link" href="#Renderers/HorizontalMIDIRenderer">HorizontalMIDIRenderer</a></h3>
+          <p>Displays notes in single color and moves from right to left. Pressed notes glows. It doesn't use textures but color information from resource pack.</p>
+        </div>
+        <figure>
+          <video src="./videos/seiro_horizontal.webm" muted="" playsinline="" controls="" preload="metadata"></video>
+        </figure>
+      </div>
+      <h3 id="Renderers/HexMIDIRenderer" data-alt-ids="HexMIDIRenderer" class="notranslate heading"><a class="link" href="#Renderers/HexMIDIRenderer">HexMIDIRenderer</a></h3>
+      <p>Simulates and displays the MIDI file content with all notes and tempo events in original MIDI merged into one track. Text color is automatically set to white in video render or if background is dark. It doesn't use resource packs at all. Monospace font required.</p>
+      
+      <h2 id="Render-to-Video" data-alt-ids="Render-to-Video Save-to-mp4" class="heading"><a class="link" href="#Render-to-Video">Render to Video</a></h2>
+      <figure>
+        <img src="./images/video.png">
+        <figcaption>Render to Video dialog.</figcaption>
+      </figure>
+      <h3 id="Render-to-Video/FFmpeg" data-alt-ids="FFmpeg" class="heading"><a class="link" href="#Render-to-Video/FFmpeg">FFmpeg</a></h3>
+      <p>You need FFmpeg executable to create a video. Go to <a href="https://www.ffmpeg.org/download.html">FFmpeg website</a> and download the package (not source code).</p>
+      <div class="note green">If you place <code>ffmpeg.exe</code> in the UMP folder, UMP will automatically selcet it for you.</div>
+      <h3 id="Render-to-Video/Video-Types" data-alt-ids="Video-Types Video-Codecs" class="heading"><a class="link" href="#Render-to-Video/Video-Types">Video Types and Codecs</a></h3>
+      <ul>
+        <li>AVIUtl requires third-party <a href="#Tutorials/Open-avi-in-AVIUtl">input plugin</a>.</li>
+        <li>QuickTime Player automatically converts most types. Only converted version can be previewed in Quick Look.</li>
+        <li>After Effects CC may automatically install codecs required to open some types.</li>
+      </ul>
+      <div class="table-container">
+        <table style="text-align: center;">
+          <tbody><tr><th colspan="3">Video</th><th colspan="5">Programs</th></tr>
+          <tr><th rowspan="2">Type</th><th rowspan="2">Codec</th><th rowspan="2">Transparency</th><th colspan="3">Windows</th><th>OSX</th><th rowspan="2">After Effects CC</th></tr>
+          <tr><th>Movie &amp; TV</th><th>Media Player</th><th>AVIUtl</th><th>QuickTime Player</th></tr>
+          <tr><td rowspan="2">mp4</td><td>x264</td><td></td><td>✔</td><td>✔</td><td>✔</td><td>✔</td><td>✔</td></tr>
+          <tr><td>x265</td><td></td><td>✔</td><td>✔</td><td>✔</td><td></td><td>✔</td></tr>
+          <tr><td rowspan="2">mov</td><td>png</td><td>✔</td><td></td><td></td><td>✔</td><td>✔</td><td>✔</td></tr>
+          <tr><td>qtrle</td><td>✔</td><td></td><td></td><td>✔</td><td>✔</td><td></td></tr>
+          <tr><td>avi</td><td>png</td><td>✔</td><td></td><td></td><td>✔</td><td></td><td></td></tr>
+        </tbody></table>
+      </div>
+      <h3 id="Render-to-Video/Video-Preset-mp4" data-alt-ids="Video-Preset-mp4" class="heading"><a class="link" href="#Render-to-Video/Video-Preset-mp4">Presets</a></h3>
+      <ol>
+        <li><code>ultrafast</code></li>
+        <li><code>superfast</code></li>
+        <li><code>veryfast</code></li>
+        <li><code>faster</code></li>
+        <li><code>fast</code></li>
+        <li><code>medium</code></li>
+        <li><code>slow</code></li>
+        <li><code>slower</code></li>
+        <li><code>veryslow</code></li>
+        <li><code>placebo</code></li>
+      </ol>
+      <p>The upper in the list, the faster the encoding and the larger the video file. <code>placebo</code> seems to be <a href="https://trac.ffmpeg.org/wiki/Encode/H.264#FAQ">not so much effective</a>.</p>
+      <h3 id="Render-to-Video/Increase-mp4-Quality" data-alt-ids="Increase-mp4-Quality Increasing-mp4-Quality" class="heading"><a class="link" href="#Render-to-Video/Increase-mp4-Quality">Increase mp4 Quality</a></h3>
+      <p>Without changing any options, bitrate of the video is set automatically (<a href="https://www.ffmpeg.org/ffmpeg-all.html#Codec-Options">200kbps?</a>). If the video looks strange, try setting bitrate in advanced options. My recommendation is VBR with CRF of 20 or smaller.</p>
+      <figure>
+        <img src="./images/mp4_bitrate.jpg">
+        <figcaption>Left: Extremely low bitrate (CBR 250kbps). Right: Good bitrate (CRF 18).</figcaption>
+      </figure>
+      
+      <h2 id="Diagnose-MIDI" class="heading"><a class="link" href="#Diagnose-MIDI">Diagnose MIDI</a></h2>
+      <figure>
+        <img src="./images/diagnosis_1.5.png">
+        <figcaption>Diagnosing MIDI file.</figcaption>
+      </figure>
+      <p>"Count notes &amp; MIDI diagnosis" allows you to count notes and find problems in MIDI files, without actually loading and playing them. Diagnosing MIDI is much faster and takes less memory.</p>
+      <h3 id="Diagnose-MIDI/Usage" class="heading"><a class="link" href="#Diagnose-MIDI/Usage">Usage</a></h3>
+      <ol>
+        <li>Select diagnosis to run. Basic diagnosis will always be executed and can't be turned on or off.</li>
+        <li>Select or drop the file to diagnose.</li>
+        <li>If UMP finds that the file cannot be played, it will display an error and stop diagnosing. Make sure that the file isn't corrupt, and fix the file if you're the author of the MIDI.</li>
+        <li>When the diagnosis complete, the results and warnings will be displayed. UMP can play MIDI with diagnosis warnings, but if you are the author of the MIDI, consider fixing the file.</li>
+      </ol>
+      <h3 id="Diagnose-MIDI/Basic" class="heading"><a class="link" href="#Diagnose-MIDI/Basic">Basic Diagnosis</a></h3>
+      <p>Basic diagnosis is always executed and detects basic information, file corruption, and major problems that UMP doesn't support playing.</p>
+      <h4 id="Diagnose-MIDI/Basic/Fields" class="heading"><a class="link" href="#Diagnose-MIDI/Basic/Fields">Fields</a></h4>
+      <ul>
+        <li>File Size</li>
+        <li>Resolution</li>
+        <li>Tracks</li>
+        <li>Notes</li>
+        <li>Memory to Open</li>
+        <li>Duration</li>
+        <li>Tempo</li>
+      </ul>
+      <p>[Memory to Open] does not include memory that UMP uses when idle and memory required to play the MIDI after opening it. Changing config <code><a href="#Config/midi.loaderThreads">midi.loaderThreads</a></code> will also change the value displayed.</p>
+      <p>[Tempo] may show a very slight error due to the way it's stored in the MIDI file. For example, BPM of 108 becomes 107.99991360006912 on disk, and it may be displayed as 107.99 BPM on UMP.</p>
+      <h4 id="Diagnose-MIDI/Basic/Errors" class="heading"><a class="link" href="#Diagnose-MIDI/Basic/Errors">Errors</a></h4>
+      <div class="table-container">
+        <table>
+          <tbody><tr>
+            <th>Message</th>
+            <th>When / Why</th>
+            <th>Remarks</th>
+          </tr>
+          <tr>
+            <td>Not a File</td>
+            <td>A non-existing file or a folder was selected</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>Not a MIDI File</td>
+            <td>MIDI header does not match the MIDI specification</td>
+            <td>Make sure that you're diagnosing an actual MIDI file.</td>
+          </tr>
+          <tr>
+            <td>Unsupported Format</td>
+            <td>MIDI format is neither 0 nor 1</td>
+            <td>Try looking for a MIDI format option in the software you're using to create this MIDI.</td>
+          </tr>
+          <tr>
+            <td>Invalid Track</td>
+            <td>Track header does not match the MIDI specification</td>
+            <td>Make sure that you're diagnosing an actual MIDI file.</td>
+          </tr>
+          <tr>
+            <td>Track Size Mismatch</td>
+            <td>The track size declared in track header does not match the actual data length of that track</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>Huge Track</td>
+            <td>A track data longer than <math display="inline"><msup><mn>2</mn><mn>31</mn></msup><mo>-</mo><mn>9</mn></math> bytes (2,147,483,639 bytes or around 2GiB) was found</td>
+            <td>This is a limitation of Java. Move some events to other tracks so that each tracks are smaller than 2GiB.</td>
+          </tr>
+          <tr>
+            <td>Unexpected End of File</td>
+            <td>End of file was reached before all tracks were read</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>Infinity Tempo!</td>
+            <td>Non-finite tempo events was found</td>
+            <td>Calm down and please come back to finite world.</td>
+          </tr>
+          <tr>
+            <td>Unsupported Encoding</td>
+            <td>(when diagnosing a zip file) Unable to decode file names inside the zip archive</td>
+            <td>Unzip and try again.</td>
+          </tr>
+          <tr>
+            <td>No MIDI File</td>
+            <td>(when diagnosing a zip file) No MIDI file was found in the zip archive</td>
+            <td></td>
+          </tr>
+        </tbody></table>
+      </div>
+      <h4 id="Diagnose-MIDI/Basic/Warnings" class="heading"><a class="link" href="#Diagnose-MIDI/Basic/Warnings">Warnings</a></h4>
+      <div class="table-container">
+        <table>
+          <tbody><tr>
+            <th>Message</th>
+            <th>When / Why</th>
+            <th>Remarks</th>
+          </tr>
+          <tr>
+            <td>Low Resolution</td>
+            <td>MIDI resolution is less than 480 PPQN</td>
+            <td>Higher resolution allows you to increase note density and time precision. Look for the resolution setting in the software you're using to create the MIDI.</td>
+          </tr>
+          <tr>
+            <td>Extra Data</td>
+            <td>End of file was not reached after reading all tracks</td>
+            <td>Some players tries to load this data as extra tracks, but UMP won't.</td>
+          </tr>
+          <tr>
+            <td>Unexpected Status Byte</td>
+            <td>A value of 128 or greater was found in the middle of a MIDI message</td>
+            <td>A value this high may be a system real time message or a non-standard MIDI message, and UMP doesn't support either. Playing this file may cause problems in UMP or your MIDI device.</td>
+          </tr>
+        </tbody></table>
+      </div>
+      <h3 id="Diagnose-MIDI/Black-MIDI" class="heading"><a class="link" href="#Diagnose-MIDI/Black-MIDI">Black MIDI Diagnosis</a></h3>
+      <p>Black MIDI diagnosis is a more advanced and slow diagnosis to collect information useful for creating Black MIDIs.</p>
+      <h4 id="Diagnose-MIDI/Black-MIDI/Fields" class="heading"><a class="link" href="#Diagnose-MIDI/Black-MIDI/Fields">Fields</a></h4>
+      <ul>
+        <li>Moment Max NPS</li>
+        <li>Overlapping Notes</li>
+      </ul>
+      <h4 id="Diagnose-MIDI/Black-MIDI/Errors" class="heading"><a class="link" href="#Diagnose-MIDI/Black-MIDI/Errors">Errors</a></h4>
+      <p>Black MIDI Diagnois does not emit errors.</p>
+      <h4 id="Diagnose-MIDI/Black-MIDI/Warnings" class="heading"><a class="link" href="#Diagnose-MIDI/Black-MIDI/Warnings">Warnings</a></h4>
+      <div class="table-container">
+        <table>
+          <tbody><tr>
+            <th>Message</th>
+            <th>When / Why</th>
+            <th>Remarks</th>
+          </tr>
+          <tr>
+            <td>Overlapping Notes</td>
+            <td>1 or more overlapping notes was found</td>
+            <td>In the middle of a note, another note with the same channel and note number starts. Overlapping notes may not sound as you'd expect. Such notes should be placed on separate channels.</td>
+          </tr>
+        </tbody></table>
+      </div>
+
+      <h2 id="YAML" class="heading"><a class="link" href="#YAML">YAML</a></h2>
+      <p>YAML is a data serialization language used in UMP for saving some data to files. YAML is basically a collection of colon-separated key-value set.</p>
+      <p class="note green">Fun fact: YAML is a recursive acronym standing for "YAML Ain't Markup Language".</p>
+      <h3 id="YAML/Data-Type-Legend" class="heading"><a class="link" href="#YAML/Data-Type-Legend">Data Type Legend</a></h3>
+      <dl>
+        <dt>String</dt>
+        <dd>
+          <p><b>Example:</b> <code>"Hello, World!"</code></p>
+          <p>A text. Recommended to surround with <code>"</code> or <code>'</code>, but not always necessary.</p>
+        </dd>
+        <dt>Integer</dt>
+        <dd>
+          <p><b>Example:</b> <code>77</code>, <code>0x4d</code></p>
+          <p>A number with no decimals.</p>
+        </dd>
+        <dt>Float</dt>
+        <dd>
+          <p>A number. Decimals can be used.</p>
+        </dd>
+        <dt>Color</dt>
+        <dd>
+          <p><b>Example:</b> <code>0xffb900</code>(yellow), <code>0xffffff</code>(white)</p>
+          <p>A string or an integer representing hexadecimal RGB Color.</p>
+        </dd>
+        <dt>Boolean</dt>
+        <dd>
+          <p>Only <code>true</code> (Yes) or <code>false</code> (No).</p>
+        </dd>
+      </dl>
+      <h3 id="YAML/Remarks" class="heading"><a class="link" href="#YAML/Remarks">Remarks</a></h3>
+      <ul>
+        <li>UMP uses YAML version 1.1.</li>
+        <li>In YAML, only spaces can be used for indentation. Check your text editor's settings to not use tabs.</li>
+      </ul>
+      
+      <h2 id="Config" data-alt-ids="Config config-yml" class="heading"><a class="link" href="#Config">Config</a></h2>
+      <p>Some UMP settings can be changed by editing <code>config.yml</code> in UMP folder.</p>
+      <div class="note yellow">Close UMP before editing config!</div>
+      <h3>Sample</h3>
+      <div class="code-name">config.yml</div>
+      <pre><code class="yaml line-numbers hljs"><table class="hljs-ln"><tbody><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="1"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">version:</span> <span class="hljs-number">3</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="2"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">language:</span> <span class="hljs-string">en</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="3"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">midi:</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="4"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">  loaderThreads:</span> <span class="hljs-number">0</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="5"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">  loadNotesOnly:</span> <span class="hljs-literal">false</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="6"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">  usePlayThread:</span> <span class="hljs-literal">true</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="7"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">  synth:</span> <span class="hljs-literal">null</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="8"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">render:</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="9"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">  background:</span> <span class="hljs-number">0xc0c0c0</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="10"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">  font:</span> <span class="hljs-string">Monospaced</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="11"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">  fpsLimit:</span> <span class="hljs-number">120</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="12"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">  height:</span> <span class="hljs-number">720</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="13"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">  renderInterval:</span> <span class="hljs-number">5.0</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="14"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">  resourcePack:</span> <span class="hljs-literal">null</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="15"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">  usePFAColors:</span> <span class="hljs-literal">false</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="16"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">  width:</span> <span class="hljs-number">1280</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="17"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">  overlay:</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="18"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">    opaque:</span> <span class="hljs-literal">false</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="19"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">    info:</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="20"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">      scale:</span> <span class="hljs-number">1.0</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="21"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">      type:</span> <span class="hljs-string">DEFAULT</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="22"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">      position:</span> <span class="hljs-string">TOP_RIGHT</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="23"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">      showDuration:</span> <span class="hljs-literal">false</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="24"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">    statistics:</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="25"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">      render:</span> <span class="hljs-string">SHOW_ALL</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="26"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">      midi:</span> <span class="hljs-string">SHOW_NUMBERS</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="27"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">      desync:</span> <span class="hljs-string">SHOW_NUMBERS</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="28"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">    loading:</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="29"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">      showMemoryUsage:</span> <span class="hljs-literal">false</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="30"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">ui:</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="31"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">  font:</span> <span class="hljs-string">Yu</span> <span class="hljs-string">Gothic</span> <span class="hljs-string">UI</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="32"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">files:</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="33"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">  midi:</span> <span class="hljs-literal">null</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="34"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">  ffmpeg:</span> <span class="hljs-literal">null</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="35"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">  resourcePacks:</span> <span class="hljs-literal">null</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="36"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">updateChecker:</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="37"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">  checkOnStartup:</span> <span class="hljs-literal">true</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="38"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">  branch:</span> <span class="hljs-string">development</span></div></td></tr></tbody></table></code></pre>
+      <h3 id="Config/version" data-alt-ids="Config-version" class="notranslate mono heading"><a class="link" href="#Config/version">version</a></h3>
+      <ul>
+        <li><b>Type:</b> <span class="badge blue">Integer</span></li>
+        <li><b>Default:</b> <code>3</code></li>
+      </ul>
+      <p>A number to indicate what UMP versions this config file is compatible with. Do not change!</p>
+      <h3 id="Config/language" data-alt-ids="Config-language" class="notranslate mono heading"><a class="link" href="#Config/language">language</a></h3>
+      <ul>
+        <li><b>Type:</b> <span class="badge green">String</span></li>
+        <li><b>Default:</b> <code>"en"</code></li>
+      </ul>
+      <p>UI language. Can be Japanese(<code>ja</code>), English(<code>en</code>), or name of language files in the UMP folder.</p>
+      <p><b>See also:</b> <a href="#Translation">Translation</a></p>
+      <h3 id="Config/midi.loaderThreads" data-alt-ids="Config-midi.loaderThreads" class="notranslate mono heading"><a class="link" href="#Config/midi.loaderThreads">midi.loaderThreads</a></h3>
+      <ul>
+        <li><b>Type:</b> <span class="badge blue">Integer</span></li>
+        <li><b>Default:</b> <code>0</code></li>
+      </ul>
+      <p>Number of threads to use for loading MIDI. When set to 0 or less, UMP will use as many threads as possible.</p>
+      <h3 id="Config/midi.loadNotesOnly" class="notranslate mono heading"><a class="link" href="#Config/midi.loadNotesOnly">midi.loadNotesOnly</a></h3>
+      <ul>
+        <li><b>Type:</b> <span class="badge purple">Boolean</span></li>
+        <li><b>Default:</b> <code>false</code></li>
+      </ul>
+      <p>When set to <code>true</code>, Only notes in MIDI files will be loaded and played. Anything else such as instrumental change and pitch bend are ignored. UMP 1.5.1 and earlier worked this way.</p>
+      <p>When set to <code>false</code>, some of MIDI events other than notes will also be loaded and played. Although not perfect, some MIDI files will sound better.</p>
+      <h3 id="Config/midi.usePlayThread" data-alt-ids="Config-midi.usePlayThread" class="notranslate mono heading"><a class="link" href="#Config/midi.usePlayThread">midi.usePlayThread</a></h3>
+      <ul>
+        <li><b>Type:</b> <span class="badge purple">Boolean</span></li>
+        <li><b>Default:</b> <code>true</code></li>
+      </ul>
+      <p>When set to <code>true</code>, rendering and MIDI will be processed in its own thread. Those threads don't wait for each other to mentain high framerate; audio may lag behind in extreme conditions.</p>
+      <p>When set to <code>false</code>, rendering and MIDI will be processed alternately in the same thread. This negatively affects the framerate, but audio will never lag behind.</p>
+      <h3 id="Config/midi.synth" class="notranslate mono heading"><a class="link" href="#Config/midi.synth">midi.synth</a></h3>
+      <ul>
+        <li><b>Type:</b> <span class="badge green">String</span></li>
+        <li><b>Default:</b> <code>null</code></li>
+      </ul>
+      <p>The name of the previously used MIDI device. This device will be focused automatically in the splash window, so that you only need to press Enter to start UMP with your favorite MIDI device.</p>
+      <h3 id="Config/render.width" data-alt-ids="Config-render.width" class="notranslate mono heading"><a class="link" href="#Config/render.width">render.width</a></h3>
+      <ul>
+        <li><b>Type:</b> <span class="badge blue">Integer</span></li>
+        <li><b>Default:</b> <code>1280</code></li>
+        <li><b>Restriction</b>: <code>128</code> min, <code>4096</code> max</li>
+      </ul>
+      <p>Screen width.</p>
+      <h3 id="Config/render.height" data-alt-ids="Config-render.height" class="notranslate mono heading"><a class="link" href="#Config/render.height">render.height</a></h3>
+      <ul>
+        <li><b>Type:</b> <span class="badge blue">Integer</span></li>
+        <li><b>Default:</b> <code>720</code></li>
+        <li><b>Restriction</b>: <code>100</code> min, <code>2160</code> max</li>
+      </ul>
+      <p>Screen height.</p>
+      <h3 id="Config/render.fpsLimit" data-alt-ids="Config-render.fpsLimit" class="notranslate mono heading"><a class="link" href="#Config/render.fpsLimit">render.fpsLimit</a></h3>
+      <ul>
+        <li><b>Type:</b> <span class="badge blue">Integer</span></li>
+        <li><b>Default:</b> <code>100</code></li>
+      </ul>
+      <p>Limits the framerate while playing. 0 or less means unlimited.</p>
+      <h3 id="Config/render.renderInterval" data-alt-ids="Config-render.renderInterval" class="notranslate mono heading"><a class="link" href="#Config/render.renderInterval">render.renderInterval</a></h3>
+      <ul>
+        <li><b>Type:</b> <span class="badge blue">Float</span></li>
+        <li><b>Default:</b> <code>5.0</code></li>
+        <li><b>Restriction</b>: <code>0.01</code> min, <code>20.0</code> max</li>
+      </ul>
+      <p>The renderer's interval parameter. The smaller this value, the faster the notes move.</p>
+      <h3 id="Config/render.background" data-alt-ids="Config-render.background" class="notranslate mono heading"><a class="link" href="#Config/render.background">render.background</a></h3>
+      <ul>
+        <li><b>Type:</b> <span class="badge yellow">Color</span></li>
+        <li><b>Default:</b> <code>0xaaaaaa</code></li>
+      </ul>
+      <p>Background color.</p>
+      <h3 id="Config/render.usePFAColors" data-alt-ids="Config-render.usePFAColors" class="notranslate mono heading"><a class="link" href="#Config/render.usePFAColors">render.usePFAColors</a></h3>
+      <ul>
+        <li><b>Type:</b> <span class="badge purple">Boolean</span></li>
+        <li><b>Default:</b> <code>false</code></li>
+      </ul>
+      <p>When set to <code>true</code>, UMP will load PFA settings file and render notes in same colors as PFA. If failed, all colors will be random.</p>
+      <h3 id="Config/render.resourcePack" data-alt-ids="Config-render.resourcePack" class="notranslate mono heading"><a class="link" href="#Config/render.resourcePack">render.resourcePack</a></h3>
+      <ul>
+        <li><b>Type:</b> <span class="badge green">String</span></li>
+        <li><b>Default:</b> <code>null</code></li>
+      </ul>
+      <p>Name of resourcepack's file or folder to automatically load on startup. When set to <code>null</code> or any non-existing file name, default resourcepack will be used.</p>
+      <p><b>Also see:</b> <a href="#Resourcepack">Resourcepack</a></p>
+      <h3 id="Config/render.font" data-alt-ids="Config-render.font" class="notranslate mono heading"><a class="link" href="#Config/render.font">render.font</a></h3>
+      <ul>
+        <li><b>Type:</b> <span class="badge green">String</span></li>
+        <li><b>Default:</b> <code><a href="https://docs.oracle.com/javase/jp/8/docs/api/java/awt/Font.html#MONOSPACED">"Monospaced"</a></code></li>
+      </ul>
+      <p>Name of the font to use in overlays (not UI). Since Java is not that good on loading fonts, some might not work.</p>
+      <h3 id="Config/render.overlay.opaque" data-alt-ids="Config-render.overlay.opaque" class="notranslate mono heading"><a class="link" href="#Config/render.overlay.opaque">render.overlay.opaque</a></h3>
+      <ul>
+        <li><b>Type:</b> <span class="badge purple">Boolean</span></li>
+        <li><b>Default:</b> <code>false</code></li>
+      </ul>
+      <p>When set to <code>true</code>, background color of all overlays will be opaque.</p>
+      <p>When set to <code>false</code>, background color of all overlays will be semi-transparent.</p>
+      <h3 id="Config/render.overlay.info.type" data-alt-ids="Config-render.overlay.info.type" class="notranslate mono heading"><a class="link" href="#Config/render.overlay.info.type">render.overlay.info.type</a></h3>
+      <ul>
+        <li><b>Type:</b> <span class="badge green">String</span></li>
+        <li><b>Default:</b> <code>"DEFAULT"</code></li>
+        <li><b>Restriction</b>: see below</li>
+      </ul>
+      <p>What to display in the info overlay. Only the following values are allowed, otherwise it will be reverted to the default value.</p>
+      <ul>
+        <li><code>"HIDE"</code></li>
+        <li><code>"DEFAULT"</code></li>
+        <li><code>"MIDITRAIL"</code> (MIDITrail-ish)</li>
+        <li><code>"BASICS"</code> (Basic info only)</li>
+      </ul>
+      <h3 id="Config/render.overlay.info.position" data-alt-ids="Config-render.overlay.info.position" class="notranslate mono heading"><a class="link" href="#Config/render.overlay.info.position">render.overlay.info.position</a></h3>
+      <ul>
+        <li><b>Type:</b> <span class="badge green">String</span></li>
+        <li><b>Default:</b> <code>"TOP_RIGHT"</code></li>
+        <li><b>Restriction</b>: see below</li>
+      </ul>
+      <p>Position of the info overlay. Only the following values are allowed, otherwise it will be reverted to the default value.</p>
+      <ul>
+        <li><code>"TOP_LEFT"</code></li>
+        <li><code>"TOP_RIGHT"</code></li>
+        <li><code>"BOTTOM_LEFT"</code></li>
+        <li><code>"BOTTOM_RIGHT"</code></li>
+      </ul>
+      <h3 id="Config/render.overlay.info.scale" data-alt-ids="Config-render.overlay.info.scale" class="notranslate mono heading"><a class="link" href="#Config/render.overlay.info.scale">render.overlay.info.scale</a></h3>
+      <ul>
+        <li><b>Type:</b> <span class="badge blue">Float</span></li>
+        <li><b>Default:</b> <code>1.0</code></li>
+        <li><b>Restriction</b>: <code>0.25</code> min, <code>4.0</code> max</li>
+      </ul>
+      <p>Scale of the info overlay.</p>
+      <h3 id="Config/render.overlay.info.showDuration" data-alt-ids="Config-render.overlay.info.showDuration" class="notranslate mono heading"><a class="link" href="#Config/render.overlay.info.showDuration">render.overlay.info.showDuration</a></h3>
+      <ul>
+        <li><b>Type:</b> <span class="badge purple">Boolean</span></li>
+        <li><b>Default:</b> <code>false</code></li>
+      </ul>
+      <p>When set to <code>true</code>, the time portion of the playback info overlay will also display the length of the MIDI currently playing (e.g. <code>27.4</code> → <code>27.4/02:41.2</code>).</p>
+      <h3 id="Config/render.overlay.statistics.render" class="notranslate mono heading" data-alt-ids="Config-render.overlay.fps.type Config/render.overlay.fps.type"><a class="link" href="#Config/render.overlay.statistics.render">render.overlay.statistics.render</a></h3>
+      <ul>
+        <li><b>Type:</b> <span class="badge green">String</span></li>
+        <li><b>Default:</b> <code>"SHOW_ALL"</code></li>
+        <li><b>Restriction</b>: see below</li>
+      </ul>
+      <p>What to display in the render thread FPS counter overlay. Only the following values are allowed, otherwise it will be reverted to the default value.</p>
+      <ul>
+        <li><code>"HIDE"</code></li>
+        <li><code>"SHOW_NUMBERS"</code></li>
+        <li><code>"SHOW_ALL"</code></li>
+      </ul>
+      <h3 id="Config/render.overlay.statistics.midi" class="notranslate mono heading"><a class="link" href="#Config/render.overlay.statistics.midi">render.overlay.statistics.midi</a></h3>
+      <ul>
+        <li><b>Type:</b> <span class="badge green">String</span></li>
+        <li><b>Default:</b> <code>"SHOW_NUMBERS"</code></li>
+        <li><b>Restriction</b>: see below</li>
+      </ul>
+      <p>What to display in the MIDI thread FPS counter overlay. Only the following values are allowed, otherwise it will be reverted to the default value.</p>
+      <ul>
+        <li><code>"HIDE"</code></li>
+        <li><code>"SHOW_NUMBERS"</code></li>
+        <li><code>"SHOW_ALL"</code></li>
+      </ul>
+      <h3 id="Config/render.overlay.statistics.desync" class="notranslate mono heading" data-alt-ids="Config-render.overlay.desync.type Config/render.overlay.desync.type"><a class="link" href="#Config/render.overlay.statistics.desync">render.overlay.statistics.desync</a></h3>
+      <ul>
+        <li><b>Type:</b> <span class="badge green">String</span></li>
+        <li><b>Default:</b> <code>"SHOW_NUMBERS"</code></li>
+        <li><b>Restriction</b>: see below</li>
+      </ul>
+      <p>What to display in the MIDI desync overlay. Only the following values are allowed, otherwise it will be reverted to the default value.</p>
+      <ul>
+        <li><code>"HIDE"</code></li>
+        <li><code>"SHOW_NUMBERS"</code></li>
+        <li><code>"SHOW_ALL"</code></li>
+      </ul>
+      <h3 id="Config/render.overlay.loading.showMemoryUsage" class="notranslate mono heading"><a class="link" href="#Config/render.overlay.loading.showMemoryUsage">render.overlay.loading.showMemoryUsage</a></h3>
+      <ul>
+        <li><b>Type:</b> <span class="badge purple">Boolean</span></li>
+        <li><b>Default:</b> <code>false</code></li>
+      </ul>
+      <p>When set to <code>true</code>, UMP's memory usage is displayed on screen while loading a MIDI.</p>
+      <h3 id="Config/ui.font" data-alt-ids="Config-ui.font" class="notranslate mono heading"><a class="link" href="#Config/ui.font">ui.font</a></h3>
+      <ul>
+        <li><b>Type:</b> <span class="badge green">String</span></li>
+        <li><b>Default:</b> <code>"Yu Gothic UI"</code></li>
+      </ul>
+      <p>Name of font to use in UI(not overlay).</p>
+      <h3 id="Config/files.midi" data-alt-ids="Config-files.midi" class="notranslate mono heading"><a class="link" href="#Config/files.midi">files.midi</a></h3>
+      <ul>
+        <li><b>Type:</b> <span class="badge green">String</span></li>
+        <li><b>Default:</b> <code>null</code></li>
+      </ul>
+      <p>Location of last opened MIDI file.</p>
+      <h3 id="Config/files.ffmpeg" data-alt-ids="Config-files.ffmpeg" class="notranslate mono heading"><a class="link" href="#Config/files.ffmpeg">files.ffmpeg</a></h3>
+      <ul>
+        <li><b>Type:</b> <span class="badge green">String</span></li>
+        <li><b>Default:</b> <code>null</code></li>
+      </ul>
+      <p>Location of last opened ffmpeg executable.</p>
+      <h3 id="Config/files.resourcePacks" data-alt-ids="Config-files.resourcePacks" class="notranslate mono heading"><a class="link" href="#Config/files.resourcePacks">files.resourcePacks</a></h3>
+      <ul>
+        <li><b>Type:</b> <span class="badge green">String</span></li>
+        <li><b>Default:</b> <code>null</code></li>
+      </ul>
+      <p>Resourcepacks folder.</p>
+      <p>The folder where you put your resource packs. <code>null</code> means <code>resourcepacks/</code> folder inside the UMP folder. Changing this allows you to share resourcepacks between multiple instances of UMP.</p>
+      <h3 id="Config/updateChecker.checkOnStartup" data-alt-ids="Config-updateChecker.checkOnStartup" class="notranslate mono heading"><a class="link" href="#Config/updateChecker.checkOnStartup">updateChecker.checkOnStartup</a></h3>
+      <ul>
+        <li><b>Type:</b> <span class="badge purple">Boolean</span></li>
+        <li><b>Default:</b> <code>true</code></li>
+      </ul>
+      <p>When set to <code>true</code>, UMP will check for new version of UMP automatically.</p>
+      <h3 id="Config/updateChecker.branch" data-alt-ids="Config-updateChecker.branch" class="notranslate mono heading"><a class="link" href="#Config/updateChecker.branch">updateChecker.branch</a></h3>
+      <ul>
+        <li><b>Type:</b> <span class="badge green">String</span></li>
+        <li><b>Default:</b> <code>"development"</code></li>
+      </ul>
+      <p>Type of version to check for.</p>
+      <ul>
+        <li><code>"development"</code>: Development (latest) version</li>
+        <li><code>"stable"</code>: Stable version</li>
+      </ul>
+
+      <h2 id="Resourcepack" data-alt-ids="Making-a-Resource-Pack" class="heading"><a class="link" href="#Resourcepack">Resourcepack</a></h2>
+      <p>Resourcepack (or "Pack") is a folder or a zip file containing <code>pack.yml</code> file and following optional PNG images. Some images should be grayscale for better coloring results.</p>
+      <ul class="notranslate">
+        <li>keyBlack.png</li>
+        <li>keyBlackPressed.png</li>
+        <li>keyWhite.png</li>
+        <li>keyWhitePressed.png</li>
+        <li>note.png</li>
+        <li>noteEdge.png</li>
+      </ul>
+      <figure>
+        <img src="./images/assets.png">
+        <figcaption>How resourcepack images are used in UMP. Colored images means they should be in grayscale.</figcaption>
+      </figure>
+      <figure>
+        <img src="./images/pack_example.png">
+        <figcaption>An example of a resourcepack folder.</figcaption>
+      </figure>
+      <p><code>note</code> and <code>noteEdge</code> should be 1 pixel high. Others can be any size. Images are resized without anti-aliasing for maximum performance.</p>
+      <h3 id="Resourcepack/Format" class="heading"><a class="link" href="#Resourcepack/Format">Pack Format</a></h3>
+      <p>Pack format is a number to indicate what UMP versions a resourcepack is made for. The current latest pack format is 1.</p>
+      <div class="table-container">
+        <table>
+          <tbody><tr>
+            <th>Pack format</th>
+            <th>Supported UMP versions</th>
+          </tr>
+          <tr>
+            <td>0</td>
+            <td>1.3–present</td>
+          </tr>
+          <tr>
+            <td>1</td>
+            <td>1.7–present</td>
+          </tr>
+        </tbody></table>
+      </div>
+      <h3 id="Resourcepack/pack-yml" data-alt-ids="pack-yml" class="notranslate mono heading"><a class="link" href="#Resourcepack/pack-yml">pack.yml</a></h3>
+      <h4>Sample</h4>
+      <pre><code class="yaml line-numbers hljs"><table class="hljs-ln"><tbody><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="1"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">format:</span> <span class="hljs-number">1</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="2"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">name:</span> <span class="hljs-string">Synthesia</span> <span class="hljs-string">Note</span> <span class="hljs-string">Colors</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="3"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">version:</span> <span class="hljs-number">2.0</span><span class="hljs-number">.0</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="4"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">author:</span> <span class="hljs-string">PipiraMine</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="5"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">description:</span> <span class="hljs-literal">No</span> <span class="hljs-string">random</span> <span class="hljs-string">colors</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="6"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">note:</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="7"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">  borderWidth:</span> <span class="hljs-number">1.5</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="8"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">  loopColors:</span> <span class="hljs-literal">true</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="9"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">  colors:</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="10"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-bullet">    -</span> <span class="hljs-number">0x85f202</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="11"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-bullet">    -</span> <span class="hljs-number">0x71aceb</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="12"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-bullet">    -</span> <span class="hljs-number">0xf94b3b</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="13"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-bullet">    -</span> <span class="hljs-number">0xe18de6</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="14"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-bullet">    -</span> <span class="hljs-number">0xffec00</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="15"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-bullet">    -</span> <span class="hljs-number">0xffa300</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="16"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">keyboard:</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="17"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">  whiteKeyGap:</span> <span class="hljs-number">1</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="18"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">  background:</span> <span class="hljs-number">0x494949</span></div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="19"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-attr">signature:</span> <span class="hljs-literal">null</span></div></td></tr></tbody></table></code></pre>
+      <h4 id="Resourcepack/pack-yml/pack-yml-format" data-alt-ids="pack-yml-format" class="notranslate mono heading"><a class="link" href="#Resourcepack/pack-yml/pack-yml-format">format</a></h4>
+      <ul>
+        <li><b>Type:</b> <span class="badge blue">Integer</span></li>
+      </ul>
+      <p>Format of the pack. Must be <code>1</code> for new packs.</p>
+      <h4 id="Resourcepack/pack-yml/pack-yml-name" data-alt-ids="pack-yml-name" class="notranslate mono heading"><a class="link" href="#Resourcepack/pack-yml/pack-yml-name">name</a></h4>
+      <ul>
+        <li><b>Type:</b> <span class="badge green">String</span></li>
+        <li><b>Default:</b> <code>null</code></li>
+      </ul>
+      <p>Name of the pack to show in pack list.</p>
+      <h4 id="Resourcepack/pack-yml/pack-yml-version" data-alt-ids="pack-yml-version" class="notranslate mono heading"><a class="link" href="#Resourcepack/pack-yml/pack-yml-version">version</a></h4>
+      <ul>
+        <li><b>Type:</b> <span class="badge green">String</span></li>
+        <li><b>Default:</b> <code>null</code></li>
+      </ul>
+      <p>Version of the pack to show in pack list. There's no rules for writing version.</p>
+      <h4 id="Resourcepack/pack-yml/pack-yml-author" data-alt-ids="pack-yml-author" class="notranslate mono heading"><a class="link" href="#Resourcepack/pack-yml/pack-yml-author">author</a></h4>
+      <ul>
+        <li><b>Type:</b> <span class="badge green">String</span></li>
+        <li><b>Default:</b> <code>null</code></li>
+      </ul>
+      <p>Name of author of the pack to show in pack list.</p>
+      <h4 id="Resourcepack/pack-yml/pack-yml-description" data-alt-ids="pack-yml-description" class="notranslate mono heading"><a class="link" href="#Resourcepack/pack-yml/pack-yml-description">description</a></h4>
+      <ul>
+        <li><b>Type:</b> <span class="badge green">String</span></li>
+        <li><b>Default:</b> <code>null</code></li>
+      </ul>
+      <p>Description of the pack to show in pack list.</p>
+      <h4 id="Resourcepack/pack.yml/note.borderWidth" class="notranslate mono heading"><a class="link" href="#Resourcepack/pack.yml/note.borderWidth">note.borderWidth</a></h4>
+      <ul>
+        <li><b>Type:</b> <span class="badge blue">Float</span></li>
+        <li><b>Default:</b> <code>0.0</code></li>
+      </ul>
+      <p>Width of the note border, in pixels. This value is scaled by the width of renderer (1280px = 1x scale) and then rounded down. When set to greater than 0, the border will be at least 1px wide. When set to 0 or less, the border is disabled.</p>
+      <h4 id="Resourcepack/pack-yml/pack-yml-note.loopColors" data-alt-ids="pack-yml-note.loopColors" class="notranslate mono heading"><a class="link" href="#Resourcepack/pack-yml/pack-yml-note.loopColors">note.loopColors</a></h4>
+      <ul>
+        <li><b>Type:</b> <span class="badge purple">Boolean</span></li>
+        <li><b>Default:</b> <code>false</code></li>
+      </ul>
+      <p>Whether note colors should be looped. If <code>false</code>, Colors after using all will be random.</p>
+      <figure>
+        <div class="columns">
+          <div>
+            <b><code>true</code>:</b>
+            <img src="./images/pack_loop.jpg">
+          </div>
+          <div>
+            <b><code>false</code>:</b>
+            <img src="./images/pack_noloop.jpg">
+          </div>
+        </div>
+        <figcaption>Looping 6 note colors. Default resourcepack has 16 colors.</figcaption>
+      </figure>
+      <h4 id="Resourcepack/pack-yml/pack-yml-note.colors" data-alt-ids="pack-yml-note.colors" class="notranslate mono heading"><a class="link" href="#Resourcepack/pack-yml/pack-yml-note.colors">note.colors</a></h4>
+      <ul>
+        <li><b>Type:</b> <span class="badge yellow">Color[]</span> or <span class="badge pink">Map&lt;Integer, Color&gt;</span></li>
+      </ul>
+      <p>Note color for each tracks. Use map to change specific track color(Note that track number starts from 0).</p>
+      <figure>
+        <div class="columns">
+          <img src="./images/pack_list.jpg" class="column-narrow">
+          <pre><code class="yaml hljs"><span class="hljs-attr">colors:</span>
+<span class="hljs-bullet">  -</span> <span class="hljs-number">0xff0000</span>
+<span class="hljs-bullet">  -</span> <span class="hljs-number">0x00ff00</span>
+<span class="hljs-bullet">  -</span> <span class="hljs-number">0x0000ff</span></code></pre>
+        </div>
+        <figcaption>Using list(with <code>loopColors true</code>)</figcaption>
+      </figure>
+      <figure>
+        <div class="columns">
+          <img src="./images/pack_map.jpg" class="column-narrow">
+          <pre><code class="yaml hljs"><span class="hljs-attr">colors:</span>
+  <span class="hljs-number">1</span><span class="hljs-string">:</span> <span class="hljs-number">0xffffff</span>
+  <span class="hljs-number">3</span><span class="hljs-string">:</span> <span class="hljs-number">0x000000</span></code></pre>
+        </div>
+        <figcaption>Using map. Note that random color (track 0 and 2 in this case) is always different in each color loop, even if <code>loopColors</code> is <code>true</code>.</figcaption>
+      </figure>
+      <h4 id="Resourcepack/pack.yml/keyboard.whiteKeyGap" class="notranslate mono heading"><a class="link" href="#Resourcepack/pack.yml/keyboard.whiteKeyGap">keyboard.whiteKeyGap</a></h4>
+      <ul>
+        <li><b>Type:</b> <span class="badge blue">Float</span></li>
+        <li><b>Default:</b> <code>0.0</code></li>
+      </ul>
+      <p>The gap between white keys on renderers with a keyboard, in pixels. This value is scaled by the width of renderer (1280px = 1x scale) and then rounded down. When set to greater than 0, there will be at least 1px gap. When set to 0 or less, the gap is disabled.</p>
+      <h4 id="Resourcepack/pack.yml/keyboard.background" class="notranslate mono heading"><a class="link" href="#Resourcepack/pack.yml/keyboard.background">keyboard.background</a></h4>
+      <ul>
+        <li><b>Type:</b> <span class="badge yellow">Color</span></li>
+        <li><b>Default:</b> <code>0x000000</code></li>
+      </ul>
+      <p>The color of the gaps between white keys, visible only when <code>keyboard.whiteKeyGap</code> is greater than 0.</p>
+      <h4 id="Resourcepack/pack-yml/pack-yml-signature" data-alt-ids="pack-yml-signature" class="notranslate mono heading"><a class="link" href="#Resourcepack/pack-yml/pack-yml-signature">signature</a></h4>
+      <ul>
+        <li><b>Type:</b> <span class="badge green">String</span></li>
+        <li><b>Default</b>: <code>null</code></li>
+      </ul>
+      <p>A digital signature of the pack, issued by UMP devs, to prove the pack is verified. Don't set a value for new packs.</p>
+
+      <h2 id="Translation" class="heading"><a class="link" href="#Translation">Translation</a></h2>
+      <p>UMP supports Japanese and English by default. You can easily add translations by simply creating "lang" foler and placing language files in it.</p>
+      <figure>
+        <img src="./images/lang_install.png">
+        <figcaption>Installing a language file.</figcaption>
+      </figure>
+      <h3 id="Translation/Language-Format" data-alt-ids="Language-Format" class="heading"><a class="link" href="#Translation/Language-Format">Language Format</a></h3>
+      <pre><code class="lang hljs"><span class="hljs-comment"># Syntax:</span>
+<span class="hljs-attr">key=</span>value
+<span class="hljs-comment"># Examples:</span>
+<span class="hljs-attr">_lang=</span>English
+<span class="hljs-attr">converter.speedLimit=</span>Slow down render to <span class="hljs-variable">%s</span><span class="hljs-variable">%%</span>
+<span class="hljs-attr">converter.speedLimit.unlimited=</span>No render speed limit
+<span class="hljs-attr">converter.done=</span>Finished rendering to:<span class="hljs-meta">\n</span><span class="hljs-variable">%s</span></code></pre>
+      <ul>
+        <li>Key and value is separated by <code>=</code>.</li>
+        <li>Lines starting with <code>#</code> are ignored.</li>
+        <li>Some values can have line breaks by <code>\n</code>.</li>
+        <li><code>%s</code> in values are replaced with data passed from UMP, and <code>%%</code> with the literal <code>%</code> character. You can also use <code>%1$s</code> or <code>%2$s</code> instead of <code>%s</code>, which will be replaced with first data, second data, and so on.</li>
+        <li>Value for key <code>_lang</code> is used as language name. Make sure to set value for this. More info in next section.</li>
+      </ul>
+      <h3 id="Translation/Language-Metadata" data-alt-ids="Language-Metadata" class="heading"><a class="link" href="#Translation/Language-Metadata">Language Metadata</a></h3>
+      <p>Metadata has key starting with <code>_</code> to distinguish from UI translations.</p>
+      <h4 class="notranslate mono">_lang</h4>
+      <p>Name of this language. Used in [Languages] dialog and welcome window.</p>
+      <h4 class="notranslate mono">_lang.xx</h4>
+      <p>Name of this language in other language. Used in [Languages] dialog, next to language with file name same as <code>xx</code> part.</p>
+      <figure>
+        <div class="columns">
+          <img src="./images/lang_names.png" class="column-narrow">
+          <div>
+            <div class="code-name">ja.lang</div>
+            <pre><code class="lang hljs"><span class="hljs-attr">_lang=</span>日本語
+<span class="hljs-attr">_lang.</span><b><span class="hljs-attr">en</span></b><span class="hljs-attr">=</span>Japanese</code></pre>
+            <div class="code-name"><b>en</b>.lang</div>
+            <pre><code class="lang hljs"><span class="hljs-attr">_lang=</span>English</code></pre>
+            <div class="code-name">zh.lang</div>
+            <pre><code class="lang hljs"><span class="hljs-attr">_lang=</span>簡体中文
+<span class="hljs-attr">_lang.</span><b><span class="hljs-attr">en</span></b><span class="hljs-attr">=</span>Chinese Simplified</code></pre>
+          </div>
+        </div>
+        <figcaption>Selecting language with filename of <b>en</b>.lang to display <code>_lang.<b>en</b></code> in other languages.</figcaption>
+      </figure>
+      <h4 class="notranslate mono">_font</h4>
+      <p>Name of suitable fonts for displaying this language. To support more operating systems, multiple fonts can be specified, separated by commas with no spaces around. The first installed font in this list will be used, or the <a href="https://docs.oracle.com/javase/jp/8/docs/api/java/awt/Font.html#SANS_SERIF">default sans serif</a> if no fonts are installed.</p>
+      <figure>
+        <div class="columns">
+          <img src="./images/lang_font.png" class="column-narrow">
+          <div>
+            <div class="code-name">ja.lang</div>
+            <pre><code class="lang hljs"><span class="hljs-attr">_font=</span>Yu Gothic UI,Meiryo UI,メイリオ</code></pre>
+          </div>
+        </div>
+        <figcaption>Font displayed in language dialog. In Windows 8 Yu Gothic UI doesn't exist, so next font in the list, Meiryo UI, will be displayed.</figcaption>
+      </figure>
+      <h4 class="notranslate mono">_createdBy</h4>
+      <p>Name of translators. Not yet used in UMP, but reserved for future use.</p>
+
+      <h2 id="Updating" class="heading"><a class="link" href="#Updating">Updating</a></h2>
+      <h3 id="Updating/Checking-for-Updates" class="heading"><a class="link" href="#Updating/Checking-for-Updates">Checking for Updates</a></h3>
+      <figure>
+        <img src="./images/update_checker.png" alt="An update check dialog showing that new version is available.">
+      </figure>
+      <p>UMP checks for a new version on startup and notifies you in the [Help] menu if one is found. To disable this, set Config <a href="#Config/updateChecker.checkOnStartup">updateChecker.checkOnStartup</a> to <code>false</code>.</p>
+      <p>UMP only checks for updates and doesn't update itself. Update UMP by installing the new version manually.</p>
+      <h3 id="Updating/Update-Names" class="heading"><a class="link" href="#Updating/Update-Names">Update Names</a></h3>
+      <p>Each major update since version 1.2 has a name that indicates the main changes.</p>
+      <div class="table-container">
+        <table>
+          <tbody><tr><th>Version</th><th>Release Date</th><th>Update Name</th><th>Main changes</th></tr>
+          <tr><td>1.0  </td><td>2017-11-17</td><td rowspan="2"></td><td rowspan="2"></td></tr>
+          <tr><td>1.0.1</td><td>2017-11</td></tr>
+          <tr><td>1.1  </td><td>2017-11</td><td></td><td></td></tr>
+          <tr><td>1.2  </td><td>2017-12</td><td rowspan="3">The Color Boost Update</td><td rowspan="3">Increased note colors</td></tr>
+          <tr><td>1.2.1</td><td>2017-12</td></tr>
+          <tr><td>1.2.2</td><td>2017-12</td></tr>
+          <tr><td>1.3  </td><td>2018-04</td><td>The "Make good videos guys" Update</td><td>Introduction of resourcepacks<br>Multithreading and performance improvements<br>Bugfixes in video render</td></tr>
+          <tr><td>1.4  </td><td>2018-07</td><td rowspan="2">The "Small but Big" Update</td><td rowspan="2">General improvements<br>Quality-of-life changes</td></tr>
+          <tr><td>1.4.1</td><td>2018-09</td></tr>
+          <tr><td>1.5  </td><td>2019-04-01</td><td rowspan="2">The Clean Update</td><td rowspan="2">UI design and visual improvements</td></tr>
+          <tr><td>1.5.1</td><td>2019-04-29</td></tr>
+          <tr><td>1.6  </td><td>2023-03-29</td><td rowspan="3">The MIDI Player Update</td><td rowspan="3">Support for pause<br>Loading and playing MIDI events other than notes<br>GPU rendering</td></tr>
+          <tr><td>1.6.1</td><td>2024-01-14</td></tr>
+          <tr><td>1.6.2</td><td>2024-01-16</td></tr>
+          <tr><td>1.7  </td><td>2024-08-03</td><td rowspan="3">The Great Video Update</td><td rowspan="3">Video render enhancements<br>Improved support for any render resolutions<br>New UI design<br>Overall visual improvements</td></tr>
+          <tr><td>1.7.1</td><td>2024-08-10</td></tr>
+          <tr><td>1.7.2</td><td>2025-03-30</td></tr>
+        </tbody></table>
+      </div>
+      <h3 id="Updating/Stable-Version" class="heading"><a class="link" href="#Updating/Stable-Version">Stable Version</a></h3>
+      <p>The version just before the latest major update is called the "stable" version. For example, when version 1.6 is released, the previous version, 1.5.1, is stable. Minor updates like 1.6.1 and 1.6.2 do not change the stable version. And when 1.7 is released, the previous version, 1.6.2, becomes the new stable version.</p>
+      <p>The stable version exists as a fallback in case the latest version doesn't work properly, since the stable version has been used by real users and many bugs are fixed through minor updates. Currently, we're making UMP updates very slowly, so the stable version sometimes points to a version so old that it almost looks like a dinosaur. The stable version is not recommended for normal use. (In fact, the stable update from 1.5.1 to 1.6.2 took 5 years)</p>
+      <p>If you really need a stable version of UMP, it is available on the UMP main page just like the latest version. If you set Config <a href="#Config/updateChecker.branch">updateChecker.branch</a> to <code>stable</code>, the update check will only notify you of updates to the stable version.</p>
+
+      <h2 id="Tutorials" data-alt-ids="Tutorials Small-Tips" fold-subheadings="" class="heading"><a class="link" href="#Tutorials">Tutorials</a></h2>
+      <h3>Index</h3>
+      <ul>
+        <li><a href="#Tutorials/Memory-Allocation">Memory Allocation</a></li>
+        <li><a href="#Tutorials/Apply-WinMM-Patch">Apply WinMM Patch</a></li>
+        <li><a href="#Tutorials/Change-Note-Color">Change Note Colors</a></li>
+        <li><a href="#Tutorials/Sync-Sound">Sync Sound to Screen</a></li>
+        <li><a href="#Tutorials/Open-avi-in-AVIUtl">Open AVI in AVIUtl</a></li>
+      </ul>
+      <h3 id="Tutorials/Memory-Allocation" data-alt-ids="Tutorials/Allocate-More-Memory Allocate-More-Memory Memory" class="heading"><a class="link" href="#Tutorials/Memory-Allocation">Memory Allocation</a></h3>
+      <ul class="horizontal">
+        <li><b>Related manual sections:</b> <ul class="horizontal commas">
+          <li><a href="#Launcher">The UMP Launcher</a></li>
+          <li><a href="#Command-Line-Usage">Command Line Usage</a></li>
+        </ul></li>
+      </ul>
+      <p>UMP runs on top of a program called JVM, which limits how much memory UMP can use. To open bigger MIDIs, you might need to change this limit, called <em>Memory Allocation</em>.</p>
+      <h4>Limitations</h4>
+      <p>Before you begin, check how much memory is available on your PC. Allocations larger than that have no benefit, and may prevent UMP from even starting.</p>
+      <p>If your PC is 32-bit, UMP will not start if you try to allocate more than 2GB. This is a physical limitation of 32-bit PCs, and we recommend that you get a new PC to allocate more.</p>
+      <p>If you have 32-bit Java, UMP will also not start if you attempt to allocate more than 2GB. However, unless your PC is 32-bit, you can remove this limitation by installing 64-bit Java (also see <a href="#Quick-Start/Java">Quick Start</a>).</p>
+      <p>How to check the amount of memory in your PC and whether your PC is 32-bit or not depends on the OS. We'll not cover them here; search online for more information.</p>
+      <h4>Changing Memory Allocation in Launcher</h4>
+      <ol>
+        <li>Open <code>MIDIPlayer.bat</code> in your favorite text editor.
+        <figure>
+          <img src="./images/bat_edit.png">
+          <figcaption>One of ways you can open the file in Notepad.</figcaption>
+        </figure></li>
+        <li>Update values of launcher options <code>INITIAL_MEMORY</code> and <code>MAX_MEMORY</code> to the new allocation.
+          <figure>
+            <div class="code-name">MIDIPlayer.bat (before)</div>
+            <pre><code data-first-line="5" class="dos line-numbers hljs"><table class="hljs-ln"><tbody><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="5"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-built_in">set</span> INITIAL_MEMORY=<span class="hljs-number">2</span>G</div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="6"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-built_in">set</span> MAX_MEMORY=<span class="hljs-number">2</span>G</div></td></tr></tbody></table></code></pre>
+            <div class="code-name">MIDIPlayer.bat (after)</div>
+            <pre><code data-first-line="5" class="dos line-numbers hljs"><table class="hljs-ln"><tbody><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="5"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-built_in">set</span> INITIAL_MEMORY=<span class="hljs-number">6</span>G</div></td></tr><tr><td class="hljs-ln-numbers"><div class="hljs-ln-line hljs-ln-n" data-line-number="6"></div></td><td class="hljs-ln-code"><div class="hljs-ln-line"><span class="hljs-built_in">set</span> MAX_MEMORY=<span class="hljs-number">6</span>G</div></td></tr></tbody></table></code></pre>
+            <figcaption>Changing Launcher options to use 6GB memory</figcaption>
+            <img src="./images/bat_notepad.png">
+            <figcaption>How it looks after changing options in Notepad.</figcaption>
+          </figure></li>
+        <li>Save file and restart UMP.</li>
+      </ol>
+      <h4>Changing Memory Allocation in Command Line</h4>
+      <p>For those who don't use the Launcher, add the <code>-Xms</code> and <code>-Xmx</code> arguments between <code>java</code> and <code>-jar</code> as shown in the following example.</p>
+      <figure>
+        <div class="code-name">Terminal</div>
+        <pre><code class="bash hljs"><span class="hljs-comment"># before</span>
+$ java -jar MIDIPlayer.jar
+
+<span class="hljs-comment"># after</span>
+$ java -Xms6G -Xmx6G -jar MIDIPlayer.jar</code></pre>
+        <figcaption>Command to start UMP with memory allocation of 6GB.</figcaption>
+      </figure>
+      <h4>Getting Out of Memory</h4>
+      <p>If you use the Launcher, UMP will immediately close itself when allocated memory is exausted. You can disable this behavior by changing Launcher option <code>CRASH_ON_OUT_OF_MEMORY</code> to <code>false</code>. However, since running out of memory is an unrecoverable error to any programs in general, UMP may be very unstable.</p> <figure>
+        <img src="./images/launcher_oom.png">
+        <figcaption>An out of memory message displayed in the Launcher when UMP ran out of memory</figcaption>
+      </figure>
+      <h3 id="Tutorials/Apply-WinMM-Patch" data-alt-ids="Apply-WinMM-Patch Applying-WinMM-Patch" class="heading"><a class="link" href="#Tutorials/Apply-WinMM-Patch">Apply WinMM Patch</a></h3>
+      <p>MIDI performance on Windows 10 is terrible. Let's improve that drastically with WinMM patch.</p>
+      <p>Since UMP runs on a program called JVM, you need to patch JVM instead of UMP.</p>
+      <div class="note yellow">It's recommended to patch JVM every time you update Java, just to be sure.</div>
+      <div class="note yellow">If you've patched anything using OmniMIDI 7.1 or older, you really should patch them again using latest version of OmniMIDI! Old patch contains serious security issue!</div>
+      <h4>Find JVM</h4>
+      <ol>
+        <li>Have UMP running.</li>
+        <li>
+          Open Task Manager.
+          <ul>
+            <li>If you see [More details] at bottom-left of the window, click it.</li>
+          </ul>
+        </li>
+        <li>
+          In [Processes] tab, find a JVM process that is called "Java(TM) Platform SE binary" and shows UMP when expanded. Right click on it and select [Open file location].
+          <figure>
+            <img src="./images/java.png">
+            <figcaption>JVM process running UMP.</figcaption>
+          </figure>
+        </li>
+        <li>
+          File explorer will open. Copy the path.
+          <figure>
+            <img src="./images/java_folder.png">
+            <figcaption>Path can be copied by right clicking on the address bar and selecting [Copy address as text].</figcaption>
+          </figure>
+        </li>
+      </ol>
+      <!-- WIP
+      <p>If you're using Wine (replace <code>xxx</code> with Java update number):</p>
+      <pre><code class="nohighlight">C:\Program Files\Java\jre1.8.0_xxx\bin\java.exe</code></pre>
+      -->
+      <h4>Patch with OmniMIDI</h4>
+      <ul class="horizontal">
+        <li>Requirements: <ul class="horizontal commas">
+          <li><a href="https://github.com/KeppySoftware/OmniMIDI">OmniMIDI</a></li>
+        </ul></li>
+      </ul>
+      <ol>
+        <li>
+          Open OmniMIDI Configurator <b>as administrator</b> and go [Tools] -&gt; [Windows Multimedia Wrapper].
+          <figure>
+            <div class="columns">
+              <div class="column-narrow">
+                <img src="./images/patch.png">
+              </div>
+              <div class="column-narrow">
+                <img src="./images/patch_dialog.png">
+              </div>
+            </div>
+            <figcaption>Windows Multimedia Wrapper.</figcaption>
+          </figure>
+        </li>
+        <li>Click [Patch an application].</li>
+        <li>
+          In [Select an application to patch] dialog, go to the JVM folder and select <code>java.exe</code>.
+          <figure>
+            <img src="./images/patch_folder.png">
+            <figcaption>Path can be pasted by clicking on empty space of the address bar (or right click and select [Edit address]).</figcaption>
+          </figure>
+        </li>
+        <li>Restart UMP.</li>
+        <li>Done!</li>
+      </ol>
+      <h4>Patch Manually</h4>
+      <ul class="horizontal commas">
+        <li>Requirements: <a href="https://github.com/KeppySoftware/OmniMIDI/tree/14.6.13.0/OmniMIDIConfigurator/OmniMIDIConfigurator/Resources/WinMM">Patch File</a></li>
+      </ul>
+      <ol>
+        <li>Download <code>winmm32wrp.dll</code> (for 32-bit) or <code>winmm64wrp.dll</code> (for 64-bit) depending on architecture of your JVM.</li>
+        <li>Place the patch file into JVM folder. Administrator privilege may be required.</li>
+        <li>Restart UMP.</li>
+        <li>Done!</li>
+      </ol>
+      <h3 id="Tutorials/Change-Note-Color" data-alt-ids="Change-Note-Color" class="heading"><a class="link" href="#Tutorials/Change-Note-Color">Change Note Colors</a></h3>
+      <ul class="horizontal">
+        <li><b>Related manual sections:</b> <ul class="horizontal commas">
+          <li><a href="#YAML">YAML</a></li>
+          <li><a href="#Config">Config</a></li>
+          <li><a href="#Resourcepack">Resourcepack</a></li>
+        </ul></li>
+      </ul>
+      <p>Resourcepacks allows you to change color of notes.</p>
+      <ol>
+        <li>
+          Check what track has the notes you want to change color. <b>Skip all tracks with no notes</b>, <b>count from 0</b> and remember the number of that track.
+          <figure>
+            <img src="./images/tutorial/color1.jpg">
+          </figure>
+        </li>
+        <li>
+          Open <code>resourcepacks</code> folder (create if it doesn't exist) in UMP folder, create new folder with any name, create new file named <code>pack.yml</code> in that folder.
+          <figure>
+            <img src="./images/tutorial/color2.jpg">
+            <figcaption>Folder structure after this step</figcaption>
+          </figure>
+        </li>
+        <li>
+          Open <code>pack.yml</code> in text editor and write:
+          <pre><code class="yaml hljs"><span class="hljs-attr">format:</span> <span class="hljs-number">0</span>
+<span class="hljs-attr">name:</span> <span class="hljs-string">(Any</span> <span class="hljs-string">name)</span>
+<span class="hljs-attr">version:</span> <span class="hljs-number">1.0</span>
+<span class="hljs-attr">author:</span> <span class="hljs-string">(Your</span> <span class="hljs-string">name)</span>
+<span class="hljs-attr">description:</span> <span class="hljs-string">(Short</span> <span class="hljs-string">description)</span>
+<span class="hljs-attr">note:</span>
+<span class="hljs-attr">  colors:</span>
+    <span class="hljs-string">(Track</span> <span class="hljs-string">number):</span> <span class="hljs-string">(Color</span> <span class="hljs-string">you</span> <span class="hljs-string">want)</span></code></pre>
+          <div class="note green">Not to mention you don't need to use your real name.</div>
+          <div class="note green">
+            You can also use list if you want to change many colors from track 0:
+            <pre><code class="yaml hljs"><span class="hljs-attr">note:</span>
+<span class="hljs-attr">  colors:</span>
+<span class="hljs-bullet">  -</span> <span class="hljs-string">(Color</span> <span class="hljs-number">0</span><span class="hljs-string">)</span>
+<span class="hljs-bullet">  -</span> <span class="hljs-string">(Color</span> <span class="hljs-number">1</span><span class="hljs-string">)</span>
+<span class="hljs-bullet">  -</span> <span class="hljs-string">(Color</span> <span class="hljs-number">2</span><span class="hljs-string">)</span></code></pre>
+    </div>
+        </li>
+        <li>Save the file, return to UMP and go [Options] -&gt; [Resourcepacks].</li>
+        <li>Select your pack you just made, click [Done].</li>
+        <li>Done!</li>
+      </ol>
+      <h3 id="Tutorials/Sync-Sound" data-alt-ids="Sync-Sound" class="heading"><a class="link" href="#Tutorials/Sync-Sound">Sync Sound to Screen</a></h3>
+      <ul class="horizontal">
+        <li><b>Related manual sections:</b> <ul class="horizontal commas">
+          <li><a href="#Config">Config</a></li>
+          <li><a href="#Config/midi.usePlayThread">usePlayThread</a></li>
+        </ul></li>
+      </ul>
+      <ol>
+        <li>Close UMP.</li>
+        <li>Open <code>config.yml</code> file in any text editor.</li>
+        <li>Look for <code>usePlayThread: true</code>, change it to <code>usePlayThread: false</code>.</li>
+        <li>Save the file.</li>
+        <li>Restart UMP.</li>
+      </ol>
+      <div class="note yellow">This will improve audio timings but also lowers framerate.</div>
+      <h3 id="Tutorials/Open-avi-in-AVIUtl" data-alt-ids="Open-avi-in-AVIUtl" class="heading"><a class="link" href="#Tutorials/Open-avi-in-AVIUtl">Open AVI in AVIUtl</a></h3>
+      <p>Japanese free video editing software AVIUtl can open UMP's AVI file by installing input plugin. This section in the manual is made for Japanese people and translated with no reason.</p>
+      <ol>
+        <li>Install <a href="http://pop.4-bit.jp/?page_id=7929">L-SMASH Works</a> to AVIUtl.</li>
+        <li>Open Settings([ファイル] -&gt; [環境設定] -&gt; [入力プラグインの設定] -&gt; [L-SMASH Works File Readerの設定]).</li>
+        <li>Check [Libav+L-SMASH] and [LW-Libav] at the top.</li>
+        <li>Restart AVIUtl or reopen project file.</li>
+        <li>Make sure to check [アルファチャンネルを読み込む] for videos with transparent background.</li>
+      </ol>
+      <div class="note yellow">It is impossible to use L-SMASH Works outside Japan, due to region restriction of download link.</div>
+      <div class="note green">If dropping video files on timeline isn't adding that video, right click -&gt; [メディアオブジェクトの追加] -&gt; [動画ファイル] to create empty video object, then drop video file on options dialog or open from [参照ファイル].</div>
+      <figure>
+        <img src="./images/avi_background.png">
+        <figcaption>Successfully opening AVI with transparent background, adding image and texts. Don't put text like this, as it may make notes hard to see.</figcaption>
+      </figure>
+      <h2 id="April-Features" data-alt-ids="April-Features" class="heading"><a class="link" href="#April-Features">April Features</a></h2>
+      <p>When UMP is started during April 1st and April 3rd JST, special features can be enabled by checking the [April fools?] checkbox that appears on the splash window. A new April feature is added every year or two.</p>
+      <h3>List of April features</h3>
+      <p>If you haven't opened the latest version of UMP within this period, we recommend that you don't open the following list of features, and keep them for your enjoyment until the next time you open UMP in April.</p>
+      <details>
+        <summary>Massive spoilers</summary>
+        <div class="table-container">
+          <table>
+            <tbody><tr><th>Year added</th><th>UMP versions</th><th>Feature</th></tr>
+            <tr><td>2019</td><td>1.5–present</td><td>Window title scrolls.</td></tr>
+            <tr><td>2019</td><td>1.5–present</td><td>A new renderer <b class="notranslate">PushingDefaultMIDIRenderer</b> appears, and becomes the default renderer.</td></tr>
+            <tr><td>2020</td><td>1.6 β2–present</td><td>Language select always appears in splash window. When some language is selected, the "A" (originally called <span class="notranslate">あああーあ・あーああ</span>) option appears.</td></tr>
+            <tr><td>2021</td><td>1.6 β3–present</td><td>The [Game] menu appears.</td></tr>
+            <tr><td>2022</td><td>1.6 β4–present</td><td>The option to accelerate the MIDI appears in [Play] menu.</td></tr>
+            <tr><td>2023</td><td>1.6–present</td><td>Loading a MIDI updates Windows.</td></tr>
+            <tr><td>2025</td><td>1.7.2–present</td><td>In the [Options] menu a [Weight] setting appears, allowing you to adjust the app's performance in 3 levels: Ultralight, Semilight, and Notlight.</td></tr>
+          </tbody></table>
+        </div>
+      </details>
+      <h3>Disabling April features</h3>
+      <p>In UMP version 1.5.1 or prior, the only way to disable April features is to change your PC clock to April 4th or later.</p>
+      <p>Since UMP version 1.6, adding command line option <code>--no-april</code> disables all April features.</p>
+      <p>Since UMP version 1.7.2, leaving the [April fools?] checkbox unchecked disables all April features. Adding command line option <code>--no-april</code> hides the checkbox itself.</p>
+
+      <h2 id="FAQ" data-alt-ids="faq" class="heading"><a class="link" href="#FAQ">Frequently Asked Questions &amp; Troubleshooting</a></h2>
+      <h3>Setting UMP Up</h3>
+      <details open="">
+        <summary>What do you mean by "for advanced users"?</summary>
+        <p>UMP is designed to be familiar for Black MIDI experts or people who know how to use advanced programs.</p>
+        <p><strong>UMP is not recommended if you</strong>:</p>
+        <ul>
+          <li>See (Black) MIDIs interesting and want to just jump in</li>
+          <li>Recently got a PC</li>
+          <li>Don't (want to) read wall of text</li>
+          <li>Afraid of error texts</li>
+        </ul>
+        <p>Also see the next question for alternative MIDI players.</p>
+        <p>Actually UMP should be easy to use as long as you read this manual though...</p>
+        <p>I've seen many newbies screaming around when UMP crash, while the log literally says it's just out of memory... Please don't do that.</p>
+      </details>
+      <details id="FAQ/Alternatives">
+        <summary>What are alternatives?</summary>
+        <p>Here are some alternative MIDI players and my personal opinions. When in doubt, go with Wasabi.</p>
+        <div class="table-container">
+          <table class="comparison-table">
+            <tbody><tr>
+              <th style="min-width: 8em;">Software</th>
+              <th>MIDI</th>
+              <th>Video</th>
+              <th>Platforms</th>
+              <th>License</th>
+              <th style="min-width: min(50vw, 20em);">Remarks</th>
+            </tr>
+            <tr>
+              <td>UMP</td>
+              <td class="mark">⭐⭐⭐</td>
+              <td class="mark">✅</td>
+              <td class="mark">Windows, macOS, Linux</td>
+              <td class="mark">Proprietary</td>
+              <td>This software! It's here just for comparison.</td>
+            </tr>
+            <tr>
+              <td><a href="https://github.com/BlackMIDIDevs/wasabi">Wasabi</a></td>
+              <td class="mark">⭐⭐⭐</td>
+              <td class="mark">❌</td>
+              <td class="mark">Windows, macOS, Linux</td>
+              <td class="mark">GPL 3.0</td>
+              <td>The new fastest player, with integrated MIDI synthesizer. Actively maintained as of 2025.</td>
+            </tr>
+            <tr>
+              <td><a href="https://github.com/arduano/Kiva">Kiva</a></td>
+              <td class="mark">⭐⭐</td>
+              <td class="mark">❌</td>
+              <td class="mark">Windows</td>
+              <td class="mark">DBAD</td>
+              <td>Best optimized for medium to high end systems. Sometimes faster than UMP. Doesn't need WinMM patch.</td>
+            </tr>
+            <tr>
+              <td><a href="https://osdn.net/projects/miditrail/">MIDITrail</a></td>
+              <td class="mark">⭐</td>
+              <td class="mark">❌</td>
+              <td class="mark">Windows, macOS, iOS</td>
+              <td class="mark">Proprietary</td>
+              <td>Has 3D notes and note count.</td>
+            </tr>
+            <tr>
+              <td><a href="https://github.com/brian-pantano/PianoFromAbove">Piano From Above (PFA)</a></td>
+              <td class="mark">⭐</td>
+              <td class="mark">❌</td>
+              <td class="mark">Windows</td>
+              <td class="mark">Source available</td>
+              <td>King of MIDI player before UMP.</td>
+            </tr>
+            <tr>
+              <td><a href="https://github.com/arduano/Zenith-MIDI">Zenith</a></td>
+              <td class="mark">⭐</td>
+              <td class="mark">✅</td>
+              <td class="mark">Windows</td>
+              <td class="mark">DBAD</td>
+              <td>A video renderer from the developer of Kiva. Has many options and customizations, thus slightly complex. Can also play MIDIs but don't expect performance.</td>
+            </tr>
+          </tbody></table>
+        </div>
+      </details>
+      <details>
+        <summary>Does it work on my phone/tablet?</summary>
+        <p>No. Just buy a PC!!!</p>
+      </details>
+      <details>
+        <summary>Does it work on Apple Silicon Mac?</summary>
+        <p>Yes. Make sure to install Java for Apple Sillicon, or else UMP may run slower.</p>
+      </details>
+      <details>
+        <summary>Does it work on Linux?</summary>
+        <p>Yes. UMP should work on any desktop OS if Java 8 works.</p>
+      </details>
+      <details>
+        <summary>Does it work on Java 9/10/11/12/13/14/15/16/17/18?</summary>
+        <p>Probably. But remember that UMP is made on Java 8. If you encounter any issues, try Java 8 before reporting!</p>
+      </details>
+      <details>
+        <summary>Does it work on Java 7?</summary>
+        <p>No.</p>
+      </details>
+      <h3>Using UMP</h3>
+      <details>
+        <summary>The UI is not translated + I can't play anything</summary>
+        <img src="./images/exclamation_mark_in_installation_path.png" alt="Getting an untranslated error &quot;[?]error.unexpected&quot; when trying to open a MIDI file">
+        <p>Move UMP to a folder that doesn't contain excmalation mark ("!").</p>
+        <p>UMP will not work if the installation location contains a folder that ends with exclamation mark, like <code>D:\Applications\UMP!!!!\1.6\MIDIPlayer.jar</code>. This is because of <a href="https://bugs.openjdk.org/browse/JDK-4523159">a flaw in Java itself</a> not UMP, and it's unlikely to be ever fixed.</p>
+      </details>
+      <details>
+        <summary>UMP doesn't recognize the virtual MIDI device/synth I installed</summary>
+        <p>Make sure you have the latest version of both the MIDI device and Java. If you have patched Java before, try applying the patch again.</p>
+        <p>If the problem persists, maybe the thing you just installed is not a MIDI device. Try installing one of our <a href="#Quick-Start/MIDI-Device">recommended virtual MIDI devices</a>.</p>
+        <p>UMP shows all MIDI devices recognized by the operating system. Synthesizers or instruments that don't act as MIDI devices cannot be used.</p>
+      </details>
+      <details>
+        <summary>I can't hear anything</summary>
+        <p>You're not using the MIDI device correctly. Double-check the following:</p>
+        <ul>
+          <li>You have either a physical MIDI device connected to your PC or a virtual MIDI device correctly installed</li>
+          <li>The MIDI device is configured correctly (volume, speaker, soundfonts, etc)</li>
+          <li>You selected the right MIDI device in UMP</li>
+        </ul>
+        <p>If you have no idea what a MIDI device or a soundfont is, open your eyes and read <a href="#Quick-Start">Quick Start</a> again.</p>
+      </details>
+      <details>
+        <summary>Audio lags behind</summary>
+        <p>It's a feature that allows audio to lag behind in order to mentain high framerate. You might want to do the following to minimize the lag:</p>
+        <ul>
+          <li>Use <a href="https://github.com/KeppySoftware/OmniMIDI/releases">OmniMIDI</a> as MIDI device. OmniMIDI is able to handle millions of notes per second without lagging if used correctly.</li>
+          <li>Check and adjust the settings in your MIDI device. For example, OmniMIDI has a setting called voice limit that is best kept below 1000. Try searching for what each setting does and look for extreme values.</li>
+          <li>If you're on Windows, <a href="#Tutorials/Apply-WinMM-Patch">patch Java properly</a>. Patching UMP files (e.g. MIDIPlayer.jar) is not possible and has no effect.</li>
+        </ul>
+        <p>If audio still lags after all that, the MIDI you're playing could be too powerful for your PC. Upgrade your PC or wait for technology to advance.</p>
+        <p>You can also <a href="#Tutorials/Sync-Sound">turn this feature off</a> in exchange for lower framerate.</p>
+      </details>
+      <details>
+        <summary>But it doesn't lag on other players...</summary>
+        <p>Some MIDI players has a feature that completely skips notes to recover from audio lag. There are no plans to add that feature to UMP.</p>
+      </details>
+      <details>
+        <summary>UMP sounds differently from other players</summary>
+        <p>This is the best UMP can do without increasing memory usage. When making videos, audio should be generated separately using other programs such as KMC.</p>
+      </details>
+      <details>
+        <summary>I can't open large MIDIs / It suddenly closes / It says 'out of memory'</summary>
+        <p>UMP runs under a memory limit, and when the limit is reached, UMP will either close itself or start to glitch out. If you believe your PC has enough physical memory to load larger MIDI files, follow the <a href="#Tutorials/Memory-Allocation">Memory Allocation Tutorial</a> to increase this limit.</p>
+      </details>
+      <details>
+        <summary>It lags</summary>
+        <p>Few ways to boost your FPS:</p>
+        <ul>
+          <li>Increase FPS limit or make it unlimited ([Options] -&gt; [FPS Limit...])</li>
+          <li>Use <a href="https://github.com/KeppySoftware/OmniMIDI/releases">OmniMIDI</a> as MIDI device</li>
+          <li><a href="#Tutorials/Apply-WinMM-Patch">Patch Java properly</a></li>
+        </ul>
+        <p>If none helps you, the MIDI you're playing is too powerful, or maybe UMP isn't good enough to run on your PC. I'm sorry. (try video render!)</p>
+      </details>
+      <details>
+        <summary>I see random lag spikes</summary>
+        <p>It's caused by Java cleaning memory (GC). Really hard to get rid of it completely. Video render are not affected by this.</p>
+        <p>If you're used to tune GC things, you can change JVM arguments by <a href="#Launcher">editing the Launcher</a> yourself.</p>
+      </details>
+      <details>
+        <summary>Rendering is not smooth when FPS limit is set</summary>
+        <p>This is because UMP doesn't support VSync. Few workarounds I came up with:</p>
+        <ul>
+          <li class="fps-stabilizer">Keep this text visible in your browser window.</li>
+          <li>Have any YouTube video visible in your browser window.</li>
+          <li>Set FPS limit to multiple of your monitor's refresh rate. (60, 120, 144, etc)</li>
+        </ul>
+      </details>
+      <h3>UMP Features</h3>
+      <details>
+        <summary>Why doesn't UMP support some MIDI files other players can play?</summary>
+        <p>Because those files are actually broken. There is no plan for supporting broken MIDI files. Ask MIDI authors for a fix.</p>
+      </details>
+      <details>
+        <summary>Will you add PFA's red bar?</summary>
+        <p>No. I'm leaving this difference so you can see it's not PFA in glance. I also hope you never add this.</p>
+      </details>
+      <details>
+        <summary>Can notes be transparent? / Rounded corners?</summary>
+        <p>No. Notes can't be transparent, even partially (like corners). UMP technology only works when notes are complete opaque.</p>
+      </details>
+      <details>
+        <summary>Will you support 88/256 keys?</summary>
+        <p>Not planned for now, since it'll make keys look not so good. Also you can't hear all 256 keys can you?</p>
+      </details>
+      <details>
+        <summary>Will you add audio render?</summary>
+        <p>Not planned for now, as it probably won't save much time for video editing.</p>
+      </details>
+      <h3>Others</h3>
+      <details>
+        <summary>Do I have to write credit?</summary>
+        <p>No. But it'd be appreciated! Using credit overlay in video render is also a good way to credit.</p>
+        <figure>
+          <img src="./images/credit.png">
+          <figcaption>Credit overlay.</figcaption>
+        </figure>
+        <figure>
+          <blockquote>Player: UMP</blockquote>
+          <blockquote>Video rendered with UMP 1.5<br>https://pipiraworld.web.fc2.com/ump/</blockquote>
+          <figcaption>Examples of writing credit. Link for UMP should be <code>https://pipiraworld.web.fc2.com/ump/</code>.</figcaption>
+        </figure>
+      </details>
+      <details>
+        <summary>How can I contact the devs? / Is there a UMP community?</summary>
+        <p>We have a UMP users (exclusive) Discord server where you can chat with UMP devs and around 200 users. The invite link is available in [Help] -&gt; [Discord Server].</p>
+        <p><b>Note:</b> If you're going to create a Discord account, please join the server a few days after doing that. Our server is configured to not allow newly created accounts to join, due to security reasons unique to Discord.</p>
+      </details>
+      <details>
+        <summary>Why Java?</summary>
+        <p>Because it was only language I was using at the time I started making UMP. Actually I recently did make prototype player in C++... so... maybe? (not sure if I can even finish it though)</p>
+      </details>
+      <details>
+        <summary>How many notes can UMP load?</summary>
+        <p>Up to <b>23,455,889,992,365</b> notes. A MIDI file with this much notes will be 127.9TiB in size, and UMP will use little less than 1PiB (~939,334.9GiB) of memory to load!</p>
+      </details>
+      <details>
+        <summary>Source code?</summary>
+        <p>No. Code is private as long as I continue making updates (...or maybe private forever, me in future decides that). You are not allowed to decompile.</p>
+      </details>
+      <details>
+        <summary>How can I donate?</summary>
+        <p>I currently don't have any way to accept direct $$$. Also who on earth would ever donate to UMP?</p>
+        <p><small style="opacity: 0.2;">If you're really serious, you can boost the UMP Users Discord server</small></p>
+      </details>
+      <h2 id="Some-History-Stuff" data-alt-ids="Some-History-Stuff" class="heading"><a class="link" href="#Some-History-Stuff">Appendix: Some History Stuff</a></h2>
+      <div class="history">
+        <div class="minor">
+          <h3>2500 FPS achieved</h3>
+          <small>in version 1.7, July 2024</small>
+        </div>
+        <div class="major">
+          <h3>2000 FPS achieved with new GPU rendering</h3>
+          <small>in version 1.6, March 2023</small>
+        </div>
+        <div class="minor">
+          <h3>1 year</h3>
+          <small>November 17th 2018</small>
+        </div>
+        <div class="minor">
+          <h3>Multithreaded MIDI loading</h3>
+          <small>in version 1.3, April 2018</small>
+        </div>
+        <div class="minor offtopic">
+          <h3>Discord server</h3>
+          <small>February 11th 2018</small>
+        </div>
+        <div class="minor">
+          <h3>700 FPS achieved</h3>
+          <small>in version 1.3 beta, January 2018</small>
+        </div>
+        <div class="minor">
+          <h3>200 FPS achieved</h3>
+          <small>in version 1.1, November 2017</small>
+        </div>
+        <div class="major">
+          <h3>First public version</h3>
+          <small>in version 1.0, November 17th 2017</small>
+          <p>The day that changed the Black MIDI world. Release announcement video acquired 620 views in first 7 days, which was like 300% growth compared to other videos at the time.</p>
+        </div>
+        <div class="minor">
+          <h3>First reveal</h3>
+          <small>November 8th 2017</small>
+        </div>
+        <div class="minor">
+          <h3>MIDIPlayerTest</h3>
+          <small>Unknown date–July 2017</small>
+          <p>First project to generate PFA-like image was started.</p>
+        </div>
+        <div class="minor last offtopic">
+          <h3>First MIDI project</h3>
+          <small>December 28th 2015</small>
+          <p>Creation date of the oldest file produced from my MIDI-related project.</p>
+        </div>
+      </div>
+      <ul>
+        <li id="note-1">*1: I'm not sure that this IPA is correct.</li>
+      </ul>
+      <!-- ■■ END UMP MANUAL ■■ -->
+      <footer>© 2026 PipiraMine</footer>
+    </div>
+    <div id="toc-toggle"><img src="./images/menu.svg" alt="Menu" width="100%"></div>
+    <div id="toc-bg"></div>
+    <div id="toc">
+      <ul>
+        <li><a href="../en.html" class="languages-link">UMP Main Page</a></li>
+        <li><a href="./" class="languages-link">Languages</a></li>
+      </ul>
+      <noscript>Enable Javascript to generate table of contents!</noscript>
+    <ul><li class="current"><a href="#UMP-Manual">The UMP Manual</a><ul><li><a href="#What-is-UMP">What is UMP?</a></li><li class=""><a href="#Quick-Start">Quick Start</a><ul><li><a href="#Quick-Start/Requirements">Get a Decent PC</a></li><li><a href="#Quick-Start/Java">Install Java</a></li><li><a href="#Quick-Start/MIDI-Device">Get a MIDI Device Working</a></li><li><a href="#Quick-Start/Install">Install UMP</a></li><li><a href="#Quick-Start/Start">Play a MIDI</a></li><li><a href="#Quick-Start/Next-Steps">Next Steps</a></li><li class=""><a href="#Quick-Start/Uninstallation">Uninstall UMP</a></li></ul></li><li class=""><a href="#Launcher">The UMP Launcher</a><ul><li class=""><a href="#Launcher/Options">Options</a></li></ul></li><li class=""><a href="#Command-Line-Usage">Command Line Usage</a><ul><li class=""><a href="#Command-Line-Usage/JVM-Options">JVM Options</a></li><li><a href="#Command-Line-Usage/UMP-Options">UMP Options</a></li></ul></li><li class=""><a href="#Renderers">Renderers</a><ul><li class=""><a href="#Renderers/DefaultMIDIRenderer">DefaultMIDIRenderer</a></li><li><a href="#Renderers/TickBasedDefaultMIDIRenderer">TickBasedDefaultMIDIRenderer</a></li><li><a href="#Renderers/KeyMIDIRenderer">KeyMIDIRenderer</a></li><li class=""><a href="#Renderers/HorizontalMIDIRenderer">HorizontalMIDIRenderer</a></li><li><a href="#Renderers/HexMIDIRenderer">HexMIDIRenderer</a></li></ul></li><li class=""><a href="#Render-to-Video">Render to Video</a><ul><li><a href="#Render-to-Video/FFmpeg">FFmpeg</a></li><li class=""><a href="#Render-to-Video/Video-Types">Video Types and Codecs</a></li><li><a href="#Render-to-Video/Video-Preset-mp4">Presets</a></li><li><a href="#Render-to-Video/Increase-mp4-Quality">Increase mp4 Quality</a></li></ul></li><li class=""><a href="#Diagnose-MIDI">Diagnose MIDI</a><ul><li><a href="#Diagnose-MIDI/Usage">Usage</a></li><li class=""><a href="#Diagnose-MIDI/Basic">Basic Diagnosis</a><ul><li><a href="#Diagnose-MIDI/Basic/Fields">Fields</a></li><li class=""><a href="#Diagnose-MIDI/Basic/Errors">Errors</a></li><li><a href="#Diagnose-MIDI/Basic/Warnings">Warnings</a></li></ul></li><li class=""><a href="#Diagnose-MIDI/Black-MIDI">Black MIDI Diagnosis</a><ul><li><a href="#Diagnose-MIDI/Black-MIDI/Fields">Fields</a></li><li><a href="#Diagnose-MIDI/Black-MIDI/Errors">Errors</a></li><li class=""><a href="#Diagnose-MIDI/Black-MIDI/Warnings">Warnings</a></li></ul></li></ul></li><li class=""><a href="#YAML">YAML</a><ul><li class=""><a href="#YAML/Data-Type-Legend">Data Type Legend</a></li><li class=""><a href="#YAML/Remarks">Remarks</a></li></ul></li><li class=""><a href="#Config">Config</a><ul><li><a href="#Config/version">version</a></li><li><a href="#Config/language">language</a></li><li class=""><a href="#Config/midi.loaderThreads">midi.loaderThreads</a></li><li><a href="#Config/midi.loadNotesOnly">midi.loadNotesOnly</a></li><li><a href="#Config/midi.usePlayThread">midi.usePlayThread</a></li><li><a href="#Config/midi.synth">midi.synth</a></li><li class=""><a href="#Config/render.width">render.width</a></li><li class=""><a href="#Config/render.height">render.height</a></li><li><a href="#Config/render.fpsLimit">render.fpsLimit</a></li><li><a href="#Config/render.renderInterval">render.renderInterval</a></li><li><a href="#Config/render.background">render.background</a></li><li><a href="#Config/render.usePFAColors">render.usePFAColors</a></li><li class=""><a href="#Config/render.resourcePack">render.resourcePack</a></li><li><a href="#Config/render.font">render.font</a></li><li><a href="#Config/render.overlay.opaque">render.overlay.opaque</a></li><li><a href="#Config/render.overlay.info.type">render.overlay.info.type</a></li><li><a href="#Config/render.overlay.info.position">render.overlay.info.position</a></li><li><a href="#Config/render.overlay.info.scale">render.overlay.info.scale</a></li><li><a href="#Config/render.overlay.info.showDuration">render.overlay.info.showDuration</a></li><li class=""><a href="#Config/render.overlay.statistics.render">render.overlay.statistics.render</a></li><li><a href="#Config/render.overlay.statistics.midi">render.overlay.statistics.midi</a></li><li><a href="#Config/render.overlay.statistics.desync">render.overlay.statistics.desync</a></li><li><a href="#Config/render.overlay.loading.showMemoryUsage">render.overlay.loading.showMemoryUsage</a></li><li class=""><a href="#Config/ui.font">ui.font</a></li><li><a href="#Config/files.midi">files.midi</a></li><li><a href="#Config/files.ffmpeg">files.ffmpeg</a></li><li><a href="#Config/files.resourcePacks">files.resourcePacks</a></li><li><a href="#Config/updateChecker.checkOnStartup">updateChecker.checkOnStartup</a></li><li class=""><a href="#Config/updateChecker.branch">updateChecker.branch</a></li></ul></li><li class=""><a href="#Resourcepack">Resourcepack</a><ul><li><a href="#Resourcepack/Format">Pack Format</a></li><li class=""><a href="#Resourcepack/pack-yml">pack.yml</a><ul><li><a href="#Resourcepack/pack-yml/pack-yml-format">format</a></li><li><a href="#Resourcepack/pack-yml/pack-yml-name">name</a></li><li><a href="#Resourcepack/pack-yml/pack-yml-version">version</a></li><li><a href="#Resourcepack/pack-yml/pack-yml-author">author</a></li><li><a href="#Resourcepack/pack-yml/pack-yml-description">description</a></li><li><a href="#Resourcepack/pack.yml/note.borderWidth">note.borderWidth</a></li><li class=""><a href="#Resourcepack/pack-yml/pack-yml-note.loopColors">note.loopColors</a></li><li class=""><a href="#Resourcepack/pack-yml/pack-yml-note.colors">note.colors</a></li><li class=""><a href="#Resourcepack/pack.yml/keyboard.whiteKeyGap">keyboard.whiteKeyGap</a></li><li><a href="#Resourcepack/pack.yml/keyboard.background">keyboard.background</a></li><li><a href="#Resourcepack/pack-yml/pack-yml-signature">signature</a></li></ul></li></ul></li><li class=""><a href="#Translation">Translation</a><ul><li><a href="#Translation/Language-Format">Language Format</a></li><li class=""><a href="#Translation/Language-Metadata">Language Metadata</a></li></ul></li><li class=""><a href="#Updating">Updating</a><ul><li><a href="#Updating/Checking-for-Updates">Checking for Updates</a></li><li class=""><a href="#Updating/Update-Names">Update Names</a></li><li><a href="#Updating/Stable-Version">Stable Version</a></li></ul></li><li class="current"><a href="#Tutorials">Tutorials</a><ul><li class=""><a href="#Tutorials/Memory-Allocation">Memory Allocation</a></li><li class=""><a href="#Tutorials/Apply-WinMM-Patch">Apply WinMM Patch</a></li><li class=""><a href="#Tutorials/Change-Note-Color">Change Note Colors</a></li><li class="current"><a href="#Tutorials/Sync-Sound">Sync Sound to Screen</a></li><li class=""><a href="#Tutorials/Open-avi-in-AVIUtl">Open AVI in AVIUtl</a></li></ul></li><li class=""><a href="#April-Features">April Features</a></li><li><a href="#FAQ">Frequently Asked Questions &amp; Troubleshooting</a></li><li><a href="#Some-History-Stuff">Appendix: Some History Stuff</a></li></ul></li></ul></div>
+    <script defer="" src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.12.0/highlight.min.js"></script>
+    <script defer="" src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.12.0/languages/bash.min.js"></script>
+    <script defer="" src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.12.0/languages/dos.min.js"></script>
+    <script defer="" src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.12.0/languages/yaml.min.js"></script>
+    <script defer="" src="../js/highlightjs-line-numbers.js"></script>
+    <script defer="" src="../js/toc.js"></script>
+    <script async="" src="../js/manual.js"></script>
+  <script><!--
+var fc2footerparam = 'ver=1'
+    + '&url=' + encodeURIComponent(document.location)
+    + '&service=0'
+    + '&r=' + Math.floor(Math.random() * 99999999999);
+var fc2footertag = "//vip.chps-api.fc2.com/apis/footer/?" + fc2footerparam;
+var script = document.createElement('script');
+script.src = fc2footertag;
+script.charset = "UTF-8";
+script.async = true;
+document.getElementsByTagName('head')[0].appendChild(script);
+//--></script>
+<!-- FC2, inc.-->
+<img src="//media.fc2.com/counter_img.php?id=50" style="display:none" alt="inserted by FC2 system" width="0" height="0">
+<!-- FC2, inc.-->
+
+<script charset="UTF-8">var _userPageInfo = {"fc2_footer_pos":true,"account_name":"pipiraworld"};</script><script charset="UTF-8" src="//static.fc2.com/fc2web/js/fc2_web_user_page.js?20260325" defer="" crossorigin="anonymous"></script><div id="fc2_footer" style="text-align: center; width: 100%; line-height: 14px;"><span style="font-size:12px;"><br><a target="_blank" href="//web.fc2.com/">Powered by FC2ホームページ</a></span></div><a id="bottomBar" style="position: fixed; bottom: -40px; left: 0px; z-index: 9999; transform: translateX(-50%); background-color: transparent; border-radius: 5px 5px 0px 0px; opacity: 0.3; padding: 5px; transition: 0.3s; cursor: pointer; max-height: 100px; max-width: 45px;"><img src="chrome-extension://kobncfkmjelbefaoohoblamnbackjggk/icon/icon_32.png" style="width: 32px; height: 32px;"></a></body><div id="immersive-translate-browser-popup" style="all: initial"><template shadowrootmode="open"><style>/** 基础色阶定义 **/
+:root,
+#mount[data-theme="light"],
+#mount:not([data-theme="dark"]) {
+  /* 中性灰阶（light） */
+  --c-00: #000000;
+  --c-22: #222222;
+  --c-33: #333333;
+  --c-66: #666666;
+  --c-83: #838383;
+  --c-99: #999999;
+  --c-c7: #c7c7c7;
+  --c-cc: #cccccc;
+  --c-e6: #e6e6e6;
+  --c-f5: #f5f5f5;
+  --c-ff: #ffffff;
+  /* 品牌主色阶（light） */
+  --p-main: #ea4c89;
+  --p-hover: #ec5e95;
+  --p-active: #e34a85;
+  --p-special: #ee71a2;
+  --p-disabled: #f4a5c4;
+  --p-text-disabled: #f9c9dc;
+  --p-weak: #fdedf3;
+  /* Surface 层级（light，TC 填充-1） */
+  --s-1: #f3f5f6;
+  --s-1-hover: #f6f8f9;
+  --s-1-active: #edf1f2;
+  --s-1-weak: #fafbfb;
+  /* 输入/边框（light，TC 填充-2） */
+  --input-bg-base: #fafbfc;
+  --input-border: #ecf0f7;
+  --input-border-strong: #e0e0e6;
+  --input-bg-strong: #fafdff;
+}
+
+:root[data-theme="dark"],
+[data-theme="dark"] {
+  /* 中性灰阶（dark） */
+  --c-00: #ffffff;
+  --c-22: #dbdbdb;
+  --c-33: #dbdbdb;
+  --c-66: #b3b3b3;
+  --c-83: #838383;
+  --c-99: #707070;
+  --c-c7: #666666;
+  --c-cc: #5c5c5c;
+  --c-e6: #3b3b3b;
+  --c-f5: #262626;
+  --c-ff: #222222;
+  /* 品牌主色阶（dark） */
+  --p-main: #e23c7c;
+  --p-hover: #ea4c89;
+  --p-active: #d5467d;
+  --p-special: #a93a65;
+  --p-disabled: #7e2f4d;
+  --p-text-disabled: #522335;
+  --p-weak: #26171d;
+  /* Surface 层级（dark，TC 填充-1） */
+  --s-1: #2d2e2f;
+  --s-1-hover: #323434;
+  --s-1-active: #202121;
+  --s-1-weak: #262627;
+  /* 输入/边框（dark，TC 填充-2） */
+  --input-bg-base: #2b2d30;
+  --input-border: #3e434b;
+  --input-border-strong: #43474b;
+  --input-bg-strong: #1f2123;
+}
+
+:root,
+#mount [data-theme] {
+  /* 业务/通用变量引用色阶（全局可见，含 Shadow DOM） */
+  --primary: var(--p-main);
+  --primary-hover: var(--p-hover);
+  --primary-inverse: #fff;
+  --modal-background: var(--s-1);
+  --modal-border: var(--input-border);
+  --modal-text: var(--c-22);
+  --modal-text-secondary: var(--c-66);
+  --modal-error: var(--p-main);
+  --modal-required: #f53f3f;
+  --modal-success: #68cd52;
+  --modal-button-background: var(--p-main);
+  --modal-button-text: var(--c-ff);
+  --modal-input-background: var(--input-bg-base);
+  --modal-check-color: var(--p-main);
+  --background-color: var(--c-ff);
+  --background-light-green: var(--s-1-weak, #f5f7f9);
+  --text-black-2: var(--c-22);
+  --text-gray-2: var(--c-22);
+  --text-gray-6: var(--c-66);
+  --text-gray-9: var(--c-99);
+  --text-gray-c2: var(--c-c7);
+  --switch-background-color: var(--c-c7, hsl(205deg, 16%, 77%));
+  --float-ball-more-button-border-color: var(--c-f5, #f6f6f6);
+  --float-ball-more-button-background-color: var(--c-ff);
+  --float-ball-more-button-hover-color: var(--p-weak);
+  --float-ball-more-button-svg-color: #6c6f73;
+  --service-bg-hover: var(--s-1-hover, #f7faff);
+  --service-bg: var(--s-1-weak, #fafbfb);
+}
+
+#mount {
+  --font-family: system-ui, -apple-system, "Segoe UI", "Roboto", "Ubuntu",
+    "Cantarell", "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
+    "Segoe UI Symbol", "Noto Color Emoji";
+  /* PC/H5 兼容的字号、间距、圆角、阴影变量 */
+  --f-12: 12px;
+  --f-14: 14px;
+  --f-15: 15px;
+  --f-16: 16px;
+  --f-18: 18px;
+  --f-20: 20px;
+  --space-4: 4px;
+  --space-6: 6px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-18: 18px;
+  --space-24: 24px;
+  --radius-8: 8px;
+  --radius-12: 12px;
+  --radius-16: 16px;
+  --control-height-lg: 44px;
+  --width-28: 28px;
+  --width-24: 24px;
+  --width-20: 20px;
+  --width-18: 18px;
+  --width-16: 16px;
+  --width-label-md: 56px;
+  --shadow-lg: 0 18px 48px rgba(0, 0, 0, 0.12);
+
+  /* 常规变量 */
+  --line-height: 1.5;
+  --font-weight: 400;
+  --font-size: 16px;
+  --border-radius: 4px;
+  --border-width: 2px;
+  --outline-width: 3px;
+  --spacing: 16px;
+  --typography-spacing-vertical: 24px;
+  --block-spacing-vertical: calc(var(--spacing) * 2);
+  --block-spacing-horizontal: var(--spacing);
+  --grid-spacing-vertical: 0;
+  --grid-spacing-horizontal: var(--spacing);
+  --form-element-spacing-vertical: 12px;
+  --form-element-spacing-horizontal: 16px;
+  --nav-element-spacing-vertical: 16px;
+  --nav-element-spacing-horizontal: 8px;
+  --nav-link-spacing-vertical: 8px;
+  --nav-link-spacing-horizontal: 8px;
+  --form-label-font-weight: var(--font-weight);
+  --transition: 0.2s ease-in-out;
+  --modal-overlay-backdrop-filter: blur(4px);
+  --switch-color: var(--primary-inverse);
+  --switch-checked-background-color: var(--primary);
+  --icon-xia: url("data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYiIGhlaWdodD0iMTYiIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgaWQ9IkZyYW1lIj4KPHBhdGggaWQ9IlZlY3RvciIgZD0iTTguMDAyOTEgOS42Nzk4M0wzLjgzMzM5IDUuNTEyMjFMMy4wMjUzOSA2LjMxOTgzTDguMDAzMjkgMTEuMjk1MUwxMi45NzYyIDYuMzE5ODNMMTIuMTY3OSA1LjUxMjIxTDguMDAyOTEgOS42Nzk4M1oiIGZpbGw9IiM4MzgzODMiLz4KPC9nPgo8L3N2Zz4K");
+  /* 兼容旧变量：主色直接引用品牌主色阶 */
+  --primary: var(--p-main);
+  --primary-hover: var(--p-hover);
+  --primary-inverse: #fff;
+  /* Modal 业务变量引用色阶 */
+  --modal-background: var(--s-1);
+  --modal-border: var(--input-border);
+  --modal-text: var(--c-22);
+  --modal-text-secondary: var(--c-66);
+  --modal-error: var(--p-main);
+  --modal-required: #f53f3f;
+  --modal-success: #68cd52;
+  --modal-button-background: var(--p-main);
+  --modal-button-text: var(--c-ff);
+  --modal-input-background: var(--input-bg-base);
+  --modal-check-color: var(--p-main);
+  --background-color: var(--c-ff);
+  --background-light-green: var(--s-1-weak, #f5f7f9);
+  --text-black-2: var(--c-22);
+  --text-gray-2: var(--c-22);
+  --text-gray-6: var(--c-66);
+  --text-gray-9: var(--c-99);
+  --text-gray-c2: var(--c-c7);
+  --switch-background-color: var(--c-c7, hsl(205deg, 16%, 77%));
+  --float-ball-more-button-border-color: var(--c-f5, #f6f6f6);
+  --float-ball-more-button-background-color: var(--c-ff);
+  --float-ball-more-button-hover-color: var(--p-weak);
+  --float-ball-more-button-svg-color: #6c6f73;
+  --service-bg-hover: var(--s-1-hover, #f7faff);
+  --service-bg: var(--s-1-weak, #fafbfb);
+  line-height: var(--line-height);
+  font-family: var(--font-family);
+  font-size: var(--font-size);
+}
+
+@media (max-width: 480px) {
+  :root,
+  #mount {
+    --f-12: 10px;
+    --f-14: 12px;
+    --f-15: 13px;
+    --f-16: 14px;
+    --f-18: 16px;
+    --f-20: 18px;
+    --space-4: 4px;
+    --space-6: 4px;
+    --space-8: 6px;
+    --space-12: 8px;
+    --space-16: 12px;
+    --space-18: 14px;
+    --space-24: 18px;
+    --radius-8: 6px;
+    --radius-12: 10px;
+    --radius-16: 12px;
+    --control-height-lg: 38px;
+    --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.1);
+    --width-28: 24px;
+    --width-24: 20px;
+    --width-20: 16px;
+    --width-18: 14px;
+    --width-16: 12px;
+    --width-label-md: 52px;
+  }
+}
+
+#mount * {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+:where(#mount) a,
+:where(#mount) [role="link"] {
+  --color: var(--primary);
+  --background-color: transparent;
+  outline: none;
+  background-color: var(--background-color);
+  color: var(--color);
+  -webkit-text-decoration: var(--text-decoration);
+  text-decoration: var(--text-decoration);
+  transition: background-color var(--transition), color var(--transition),
+    box-shadow var(--transition), -webkit-text-decoration var(--transition);
+  transition: background-color var(--transition), color var(--transition),
+    text-decoration var(--transition), box-shadow var(--transition);
+  transition: background-color var(--transition), color var(--transition),
+    text-decoration var(--transition), box-shadow var(--transition),
+    -webkit-text-decoration var(--transition);
+}
+:where(#mount) a:is([aria-current], :hover, :active, :focus),
+:where(#mount) [role="link"]:is([aria-current], :hover, :active, :focus) {
+  --color: var(--primary-hover);
+  --text-decoration: underline;
+}
+
+:where(#mount) label {
+  font-size: 13px;
+  line-height: 1.3;
+  color: var(--text-gray-2, #222222);
+}
+
+:where(#mount) button {
+  width: 100%;
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 1.3;
+  min-height: 44px;
+  border-radius: 12px;
+  padding: 0 14px;
+  border: none;
+  background-color: var(--primary, #ea4c89);
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease, color 0.2s ease;
+}
+
+:where(#mount) button:hover {
+  background-color: var(--primary-hover, #f082ac);
+}
+
+:where(#mount) button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+:where(#mount) select,
+:where(#mount) input,
+:where(#mount) textarea {
+  font-family: inherit;
+  color: var(--text-gray-2, #222222);
+}
+
+:where(#mount) select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  font-family: inherit;
+  color: var(--text-gray-2, inherit);
+  font-size: 13px;
+  line-height: 1.3;
+  outline: none;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 12px;
+  background-color: var(--popup-item-background-color, transparent);
+  background-image: var(--icon-xia, none);
+  background-repeat: no-repeat;
+  background-position: center right 12px;
+  background-size: 16px auto;
+  cursor: pointer;
+}
+
+:where(#mount) input[type="checkbox"] {
+  accent-color: var(--primary, #ea4c89);
+}
+
+[type="checkbox"],
+[type="radio"] {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  width: 1.25em;
+  height: 1.25em;
+  margin-top: -0.125em;
+  margin-right: 0.375em;
+  margin-left: 0;
+  -webkit-margin-start: 0;
+  margin-inline-start: 0;
+  -webkit-margin-end: 0.375em;
+  margin-inline-end: 0.375em;
+  border-width: var(--border-width);
+  font-size: inherit;
+  vertical-align: middle;
+  cursor: pointer;
+}
+[type="checkbox"]::-ms-check,
+[type="radio"]::-ms-check {
+  display: none;
+}
+[type="checkbox"]:checked,
+[type="checkbox"]:checked:active,
+[type="checkbox"]:checked:focus,
+[type="radio"]:checked,
+[type="radio"]:checked:active,
+[type="radio"]:checked:focus {
+  --background-color: var(--primary);
+  --border-color: var(--primary);
+  background-image: var(--icon-checkbox);
+  background-position: center;
+  background-size: 0.75em auto;
+  background-repeat: no-repeat;
+}
+[type="checkbox"] ~ label,
+[type="radio"] ~ label {
+  display: inline-block;
+  margin-right: 0.375em;
+  margin-bottom: 0;
+  cursor: pointer;
+}
+
+[type="checkbox"]:indeterminate {
+  --background-color: var(--primary);
+  --border-color: var(--primary);
+  background-image: var(--icon-minus);
+  background-position: center;
+  background-size: 0.75em auto;
+  background-repeat: no-repeat;
+}
+
+[type="radio"] {
+  border-radius: 50%;
+}
+[type="radio"]:checked,
+[type="radio"]:checked:active,
+[type="radio"]:checked:focus {
+  --background-color: var(--primary-inverse);
+  border-width: 0.35em;
+  background-image: none;
+}
+
+:where(#mount) [type="checkbox"][role="switch"] {
+  --background-color: var(--switch-background-color);
+  --border-color: var(--switch-background-color);
+  --color: var(--switch-color);
+  width: 2.25em;
+  height: 1.25em;
+  border: var(--border-width) solid var(--border-color);
+  border-radius: 1.25em;
+  background-color: var(--background-color);
+  line-height: 1.25em;
+}
+:where(#mount) [type="checkbox"][role="switch"]:focus {
+  --background-color: var(--switch-background-color);
+  --border-color: var(--switch-background-color);
+}
+:where(#mount) [type="checkbox"][role="switch"]:checked {
+  --background-color: var(--switch-checked-background-color);
+  --border-color: var(--switch-checked-background-color);
+}
+:where(#mount) [type="checkbox"][role="switch"]:before {
+  display: block;
+  width: calc(1.25em - (var(--border-width) * 2));
+  height: 100%;
+  border-radius: 50%;
+  background-color: var(--color);
+  content: "";
+  transition: margin 0.1s ease-in-out;
+}
+:where(#mount) [type="checkbox"][role="switch"]:checked {
+  background-image: none;
+}
+:where(#mount) [type="checkbox"][role="switch"]:checked::before {
+  margin-left: calc(1.125em - var(--border-width));
+  -webkit-margin-start: calc(1.125em - var(--border-width));
+  margin-inline-start: calc(1.125em - var(--border-width));
+}
+
+:where(#mount) [type="checkbox"][aria-invalid="false"],
+:where(#mount) [type="checkbox"]:checked[aria-invalid="false"],
+:where(#mount) [type="radio"][aria-invalid="false"],
+:where(#mount) [type="radio"]:checked[aria-invalid="false"],
+:where(#mount) [type="checkbox"][role="switch"][aria-invalid="false"],
+:where(#mount) [type="checkbox"][role="switch"]:checked[aria-invalid="false"] {
+  --border-color: var(--form-element-valid-border-color);
+}
+:where(#mount) [type="checkbox"][aria-invalid="true"],
+:where(#mount) [type="checkbox"]:checked[aria-invalid="true"],
+:where(#mount) [type="radio"][aria-invalid="true"],
+:where(#mount) [type="radio"]:checked[aria-invalid="true"],
+:where(#mount) [type="checkbox"][role="switch"][aria-invalid="true"],
+:where(#mount) [type="checkbox"][role="switch"]:checked[aria-invalid="true"] {
+  --border-color: var(--form-element-invalid-border-color);
+}
+
+.text-black {
+  color: var(--text-black-2);
+}
+
+.text-gray-2 {
+  color: var(--text-gray-2);
+}
+
+.text-gray-6 {
+  color: var(--text-gray-6);
+}
+
+.text-gray-9 {
+  color: var(--text-gray-9);
+}
+
+.text-gray-c2 {
+  color: var(--text-gray-c2);
+}
+
+.pt-4 {
+  padding-top: 16px;
+}
+
+.p-2 {
+  padding: 8px;
+}
+
+.pl-5 {
+  padding-left: 48px;
+}
+
+.p-0 {
+  padding: 0;
+}
+
+.pl-2 {
+  padding-left: 8px;
+}
+
+.pl-4 {
+  padding-left: 24px;
+}
+
+.pt-2 {
+  padding-top: 8px;
+}
+
+.pb-2 {
+  padding-bottom: 8px;
+}
+
+.pb-4 {
+  padding-bottom: 16px;
+}
+
+.pb-5 {
+  padding-bottom: 20px;
+}
+
+.pr-5 {
+  padding-right: 48px;
+}
+
+.text-sm {
+  font-size: 13px;
+}
+
+.text-base {
+  font-size: 16px;
+}
+
+.w-full {
+  width: 100%;
+}
+
+.flex {
+  display: flex;
+}
+
+.flex-row {
+  flex-direction: row;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.flex-end {
+  justify-content: flex-end;
+}
+
+.flex-grow {
+  flex-grow: 1;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.mb-0 {
+  margin-bottom: 0px;
+}
+
+.mb-2 {
+  margin-bottom: 8px;
+}
+
+.mb-4 {
+  margin-bottom: 16px;
+}
+
+.mb-3 {
+  margin-bottom: 12px;
+}
+
+.inline-block {
+  display: inline-block;
+}
+
+.py-2 {
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+.py-2-5 {
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+
+.mt-0 {
+  margin-top: 0;
+}
+
+.mt-2 {
+  margin-top: 8px;
+}
+
+.mt-3 {
+  margin-top: 12px;
+}
+
+.mt-4 {
+  margin-top: 16px;
+}
+
+.mt-5 {
+  margin-top: 20px;
+}
+
+.mt-6 {
+  margin-top: 24px;
+}
+
+.mb-1 {
+  margin-bottom: 4px;
+}
+
+.ml-4 {
+  margin-left: 24px;
+}
+
+.ml-3 {
+  margin-left: 16px;
+}
+
+.ml-2 {
+  margin-left: 8px;
+}
+
+.ml-1 {
+  margin-left: 4px;
+}
+
+.mr-1 {
+  margin-right: 4px;
+}
+
+.mr-2 {
+  margin-right: 8px;
+}
+
+.mr-3 {
+  margin-right: 16px;
+}
+
+.mx-2 {
+  margin-left: 8px;
+  margin-right: 8px;
+}
+
+.pl-3 {
+  padding-left: 12px;
+}
+
+.pr-3 {
+  padding-right: 12px;
+}
+
+.p-3 {
+  padding: 12px;
+}
+
+.px-1 {
+  padding-left: 4px;
+  padding-right: 4px;
+}
+
+.px-3 {
+  padding-left: 12px;
+  padding-right: 12px;
+}
+
+.pt-3 {
+  padding-top: 12px;
+}
+
+.px-6 {
+  padding-left: 18px;
+  padding-right: 18px;
+}
+
+.px-4 {
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+.pt-6 {
+  padding-top: 20px;
+}
+
+.py-3 {
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.py-0 {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.left-auto {
+  left: auto !important;
+}
+
+.max-h-28 {
+  max-height: 112px;
+}
+
+.max-h-30 {
+  max-height: 120px;
+}
+
+.overflow-y-scroll {
+  overflow-y: scroll;
+}
+
+.text-xs {
+  font-size: 12px;
+}
+
+.inline-flex {
+  display: inline-flex;
+}
+
+.flex-1 {
+  flex: 1;
+}
+
+.flex-3 {
+  flex: 3;
+}
+
+.flex-4 {
+  flex: 4;
+}
+
+.flex-2 {
+  flex: 2;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.max-content {
+  width: max-content;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.items-end {
+  align-items: flex-end;
+}
+
+.items-baseline {
+  align-items: baseline;
+}
+
+.my-5 {
+  margin-top: 48px;
+  margin-bottom: 48px;
+}
+
+.my-4 {
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+
+.my-3 {
+  margin-top: 16px;
+  margin-bottom: 16px;
+}
+
+.pt-3 {
+  padding-top: 12px;
+}
+
+.px-3 {
+  padding-left: 12px;
+  padding-right: 12px;
+}
+
+.pt-2 {
+  padding-top: 8px;
+}
+
+.px-2 {
+  padding-left: 8px;
+  padding-right: 8px;
+}
+
+.pt-1 {
+  padding-top: 4px;
+}
+
+.px-1 {
+  padding-left: 4px;
+  padding-right: 4px;
+}
+
+.pb-2 {
+  padding-bottom: 8px;
+}
+
+.justify-end {
+  justify-content: flex-end;
+}
+
+.w-auto {
+  width: auto;
+}
+
+.shrink-0 {
+  flex-shrink: 0;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.clickable {
+  cursor: pointer;
+}
+
+.close {
+  cursor: pointer;
+  width: 16px;
+  height: 16px;
+  background-image: var(--icon-close);
+  background-position: center;
+  background-size: auto 1rem;
+  background-repeat: no-repeat;
+  opacity: 0.5;
+  transition: opacity var(--transition);
+}
+
+.padding-two-column {
+  padding-left: 40px;
+  padding-right: 40px;
+}
+
+.muted {
+  color: #999;
+}
+
+.text-label {
+  color: #666;
+}
+
+.display-none {
+  display: none;
+}
+
+/* dark use #18232c */
+@media (prefers-color-scheme: dark) {
+  .text-label {
+    color: #9ca3af;
+  }
+}
+
+.text-decoration-none {
+  text-decoration: none;
+}
+
+.text-decoration-none:is([aria-current], :hover, :active, :focus),
+[role="link"]:is([aria-current], :hover, :active, :focus) {
+  --text-decoration: none !important;
+  background-color: transparent !important;
+}
+
+.text-overflow-ellipsis {
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.max-w-20 {
+  max-width: 180px;
+  white-space: nowrap;
+}
+
+[data-theme="light"],
+#mount:not([data-theme="dark"]) {
+  --popup-footer-background-color: #e8eaeb;
+  --popup-content-background-color: #ffffff;
+  --popup-item-background-color: #f3f5f6;
+  --popup-item-hover-background-color: #eaeced;
+  --popup-trial-pro-background-color: #f9fbfc;
+  --service-select-content-shadow: 0px 2px 12px 0px rgba(75, 76, 77, 0.2);
+  --service-select-border-color: #fafafa;
+  --service-select-selected-background-color: #f3f5f6;
+  --download-app-background: #f3f5f6;
+}
+
+[data-theme="dark"] {
+  --popup-footer-background-color: #0d0d0d;
+  --popup-content-background-color: #191919;
+  --popup-item-background-color: #272727;
+  --popup-item-hover-background-color: #333333;
+  --popup-trial-pro-background-color: #222222;
+  --service-select-content-shadow: 0px 2px 12px 0px rgba(0, 0, 0, 0.9);
+  --service-select-border-color: #2c2c2c;
+  --service-select-selected-background-color: #333333;
+  --download-app-background: #333;
+}
+
+#mount {
+  min-width: 268px;
+}
+
+body {
+  padding: 0;
+  margin: 0 auto;
+  min-width: 268px;
+  border-radius: 10px;
+}
+
+.popup-container {
+  font-size: 16px;
+  --font-size: 16px;
+  color: #666;
+  background-color: var(--popup-footer-background-color);
+  width: 316px;
+  min-width: 316px;
+}
+
+.popup-content {
+  background-color: var(--popup-content-background-color);
+  border-radius: 0px 0px 12px 12px;
+  padding: 16px 20px;
+}
+
+.immersive-translate-popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  touch-action: none;
+}
+
+.immersive-translate-popup-wrapper {
+  background: var(--background-color);
+  border-radius: 10px;
+  border: 1px solid var(--muted-border-color);
+}
+
+.main-button {
+  font-size: 15px;
+  vertical-align: middle;
+  border-radius: 12px;
+  padding: unset;
+  height: 44px;
+  line-height: 44px;
+}
+
+select.language-select,
+select.translate-service,
+select.min-select {
+  --form-element-spacing-horizontal: 0;
+  margin-bottom: 0px;
+  max-width: unset;
+  flex: 1;
+  overflow: hidden;
+  font-size: 13px;
+  border: none;
+  border-radius: 8px;
+  padding-right: 30px;
+  padding-left: 0px;
+  background-position: center right 12px;
+  background-size: 16px auto;
+  background-image: var(--icon-xia);
+  text-overflow: ellipsis;
+  color: var(--text-gray-2);
+  background-color: transparent;
+  box-shadow: unset !important;
+  cursor: pointer;
+}
+
+select.more {
+  background-position: center right;
+  padding-right: 20px;
+}
+
+select.translate-service {
+  color: var(--text-black-2);
+}
+
+.min-select-container.disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.popup-footer {
+  background-color: var(--popup-footer-background-color);
+  height: 40px;
+}
+
+.language-select-container {
+  position: relative;
+  width: 100%;
+  background-color: var(--popup-item-background-color);
+  height: 55px;
+  border-radius: 12px;
+}
+
+select.language-select {
+  color: var(--text-black-2);
+  font-size: 14px;
+  padding: 8px 24px 24px 16px;
+  position: absolute;
+  border-radius: 12px;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+}
+
+.language-select-container label {
+  position: absolute;
+  bottom: 10px;
+  left: 16px;
+  font-size: 12px;
+  color: var(--text-gray-9);
+  line-height: 12px;
+  margin: 0;
+}
+
+.translation-service-container {
+  background-color: var(--popup-item-background-color);
+  border-radius: 12px;
+}
+
+.min-select-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 44px;
+  background-color: var(--popup-item-background-color);
+  padding-left: 16px;
+}
+
+.min-select-container:first-child {
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.min-select-container:last-child {
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+.min-select-container:only-child {
+  border-radius: 10px;
+}
+
+.translate-mode {
+  width: 44px;
+  height: 44px;
+  border-radius: 22px;
+  background-color: var(--popup-item-background-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.translate-mode svg {
+  fill: var(--text-gray-2);
+}
+
+.widgets-container {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  width: 100%;
+  gap: 9px;
+}
+
+/* 当只有两个小组件时的样式优化 */
+.widgets-container.widgets-two-items {
+  gap: 16px;
+}
+
+.widgets-container.widgets-two-items .widget-item {
+  flex: 0 1 auto;
+  min-width: 93px;
+  max-width: 120px;
+}
+
+.widget-item {
+  display: flex;
+  max-width: 93px;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--popup-item-background-color);
+  font-size: 12px;
+  min-height: 44px;
+  height: 100%;
+  border-radius: 8px;
+  cursor: pointer;
+  flex: 1;
+  padding: 8px 4px;
+  text-align: center;
+}
+
+.widget-icon-text {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--text-gray-2);
+}
+
+.widgets-container svg {
+  fill: var(--text-gray-2);
+  color: var(--text-gray-2);
+}
+
+.share-button-container {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  padding: 2px 3px 0 8px;
+}
+
+.share-button-container svg {
+  fill: var(--text-gray-9);
+}
+
+.min-select-container:hover,
+.language-select-container:hover,
+.widget-item:hover,
+.translate-mode:hover {
+  background-color: var(--popup-item-hover-background-color);
+}
+
+.main-button:hover {
+  background-color: #f5508f;
+}
+
+.share-button-container:hover {
+  background-color: var(--popup-item-background-color);
+  border-radius: 6px;
+}
+
+.error-boundary {
+  background: #fff2f0;
+  border: 1px solid #ffccc7;
+  display: flex;
+  padding: 12px;
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.88);
+  word-break: break-all;
+  margin: 12px;
+  border-radius: 12px;
+  flex-direction: column;
+}
+
+.upgrade-pro {
+  border-radius: 11px;
+  background: linear-gradient(57deg, #272727 19.8%, #696969 82.2%);
+  padding: 2px 8px;
+  transform: scale(0.85);
+}
+
+.upgrade-pro span {
+  background: linear-gradient(180deg, #ffeab4 17.65%, #f8c235 85.29%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 12px;
+  margin-left: 4px;
+}
+
+.upgrade-pro svg {
+  margin-top: -2px;
+}
+
+.upgrade-pro:hover {
+  background: linear-gradient(57deg, #3d3d3d 19.8%, #949494 82.2%);
+}
+
+.border-bottom-radius-0 {
+  border-bottom-left-radius: 0 !important;
+  border-bottom-right-radius: 0 !important;
+}
+
+.trial-pro-container {
+  border-radius: 0px 0px 12px 12px;
+  background: var(--popup-trial-pro-background-color);
+  display: flex;
+  align-items: center;
+  height: 44px;
+  padding-left: 16px;
+  padding-right: 12px;
+  font-size: 12px;
+}
+
+.trial-pro-container label {
+  line-height: 13px;
+  color: var(--text-black-2);
+}
+
+.trial-pro-container img {
+  margin-left: 5px;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.upgrade-pro-discount-act {
+  height: 25px;
+  display: flex;
+  padding: 0 4px;
+  align-items: center;
+  border-radius: 15px;
+  background: linear-gradient(
+    90deg,
+    #cefbfa 11.33%,
+    #d7f56f 63.75%,
+    #fccd5e 100%
+  );
+  transform: scale(0.9);
+  box-shadow: 0px 1.8px 3.6px 0px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+}
+
+.upgrade-pro-discount-act span {
+  font-size: 12px;
+  font-weight: 700;
+  margin-left: 4px;
+  color: #222222;
+}
+
+.upgrade-pro-discount-act:hover {
+  text-decoration: unset;
+  background: linear-gradient(
+    90deg,
+    #e2fffe 11.33%,
+    #e6ff91 63.75%,
+    #ffdf93 100%
+  );
+}
+
+.custom-select-container {
+  width: 200px;
+  position: relative;
+  flex: 1;
+}
+
+#translation-service-select {
+  padding-right: 12px;
+  padding-left: 6px;
+}
+
+.custom-select-content {
+  border-radius: 12px;
+  background: var(--popup-content-background-color);
+  box-shadow: var(--service-select-content-shadow);
+  border: 1px solid var(--service-select-border-color);
+  padding: 8px;
+  position: absolute;
+  left: -68px;
+  right: 0;
+  z-index: 100;
+  overflow-y: auto;
+}
+
+.custom-select-item.default {
+  width: 100%;
+  padding: 0;
+}
+
+.custom-select-item {
+  font-size: 14px;
+  padding: 5px 8px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  color: var(--text-black-2);
+  width: auto;
+  overflow: hidden;
+  height: 30px;
+  line-height: 30px;
+}
+
+.custom-select-item-img {
+  width: 24px;
+  height: 24px;
+  margin-right: 8px;
+}
+
+@media (prefers-color-scheme: dark) {
+  .custom-select-item-img {
+    margin-right: 6px;
+  }
+}
+
+.custom-select-content .custom-select-item.selected,
+.custom-select-content .custom-select-item:hover {
+  background: var(--service-select-selected-background-color);
+}
+
+.custom-select-item > span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.custom-select-item-pro {
+  font-size: 12px;
+  margin-left: 6px;
+  display: flex;
+}
+
+.custom-select-item-pro img {
+  margin: 0 3px;
+  width: 20px;
+  flex-shrink: 0;
+}
+
+.service-select-inline-sponsor-container {
+  width: 40px;
+  min-width: 0;
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.service-select-inline-sponsor-marquee {
+  min-width: max-content;
+  display: inline-flex;
+  align-items: center;
+  column-gap: 12px;
+  animation: service-select-inline-sponsor-scroll 10s linear infinite;
+}
+
+.service-select-inline-sponsor-track {
+  min-width: max-content;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+@keyframes service-select-inline-sponsor-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(calc(-50% - 6px));
+  }
+}
+
+.custom-select-group-header {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-gray-9);
+  padding: 6px 8px 4px;
+  margin-top: 2px;
+  letter-spacing: 0.5px;
+}
+
+.more-container {
+  position: relative;
+}
+
+.new-menu-indicator {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background-color: #ef3434;
+  border-radius: 50%;
+  right: 18px;
+  top: 4px;
+}
+
+.download-app {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border-radius: 8px;
+  background: var(--download-app-background);
+  padding: 4px 8px;
+  color: var(--text-gray-6);
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Popup 动画效果 */
+@keyframes popup-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes popup-fade-out {
+  from {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(10px) scale(0.95);
+  }
+}
+
+.popup-generic-content {
+  animation: popup-fade-in 0.2s ease-out;
+}
+
+.popup-generic-content.hiding {
+  animation: popup-fade-out 0.15s ease-in;
+}
+
+select.min-select {
+  --form-element-spacing-horizontal: 0;
+  max-width: 128px;
+  overflow: hidden;
+  color: var(--primary);
+  font-size: 13px;
+  border: none;
+  padding: 0;
+  padding-right: 20px;
+  text-overflow: ellipsis;
+  color: var(--color);
+}
+select.min-select-secondary {
+  color: var(--color);
+}
+select.min-select:focus {
+  outline: none;
+  border: none;
+  --box-shadow: none;
+}
+
+select.min-select-left {
+  padding-right: 0px;
+  /* padding-left: 24px; */
+  /* background-position: center left 0; */
+  text-overflow: ellipsis;
+  text-align: left;
+}
+
+select.transform-padding-left {
+  padding-left: 12px;
+  transform: translateX(-12px);
+  background-position: center right 0px;
+}
+
+select.text-gray-6 {
+  color: var(--text-gray-6);
+}
+
+/* dark use black, for windows */
+@media (prefers-color-scheme: dark) {
+  select.language-select option,
+  select.translate-service option,
+  select.min-select option {
+    background-color: #666666;
+  }
+}
+
+select.min-select-no-arrow {
+  background-image: none;
+  padding-right: 0;
+}
+
+
+
+.activity-tips {
+  border-radius: 8px;
+  padding: 0px 8px;
+  min-height: 28px;
+  background: linear-gradient(83deg, #FACCDE -0.87%, #FCE7EF 43.13%, #FBD6E4 72.08%, #FFB3D1 96.34%);  gap: 2px;
+  color: #333;
+  cursor: pointer;
+  gap: 4px;
+}
+
+.activity-tips-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.countdown-container {
+  min-width: 50px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 12px;
+  letter-spacing: 0.01em;
+}
+
+.activity-tips-text {
+  font-weight: 600;
+  max-width: 100px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+html {
+  font-size: 17px;
+}
+
+@media print {
+  .imt-fb-container {
+    display: none !important;
+  }
+}
+
+#mount {
+  position: absolute;
+  display: none;
+  min-width: 250px;
+  height: auto;
+  --font-size: 17px;
+  font-size: 17px;
+}
+
+/* float-ball */
+.imt-fb-container {
+  position: fixed;
+  padding: 0;
+  top: 335px;
+  width: fit-content;
+  display: flex;
+  flex-direction: column;
+  display: none;
+  direction: ltr;
+  background-color: transparent !important;
+}
+
+.imt-fb-container:hover .imt-manga-button {
+  opacity: 1;
+}
+
+.imt-fb-container.left {
+  align-items: flex-start;
+  left: 0;
+}
+
+.imt-fb-container.right {
+  align-items: flex-end;
+  right: 0;
+}
+
+.imt-fb-btn {
+  cursor: pointer;
+  background: var(--float-ball-more-button-background-color);
+  height: 36px;
+  box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.08);
+}
+
+.imt-fb-btn.left {
+  border-top-right-radius: 36px;
+  border-bottom-right-radius: 36px;
+  padding-left: 3px;
+}
+
+.imt-fb-btn.right {
+  border-top-left-radius: 36px;
+  border-bottom-left-radius: 36px;
+  padding-right: 3px;
+}
+
+.imt-fb-btn.mini.left {
+  transform: translateX(-22px);
+}
+
+.imt-fb-btn.mini.right {
+  transform: translateX(22px);
+}
+
+.imt-fb-btn.mini.active {
+  transform: translateX(0);
+}
+
+.imt-fb-btn div {
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  position: relative;
+}
+
+.imt-fb-btn .imt-fb-hit-area {
+  position: absolute;
+  top: 0;
+  height: 36px;
+  bottom: -6px;
+  left: -6px;
+  right: -6px;
+  background: transparent;
+}
+
+.imt-fb-btn.mini.right .imt-fb-hit-area {
+  left: -10px;
+}
+
+.imt-fb-btn.mini.left .imt-fb-hit-area {
+  right: -10px;
+}
+
+.imt-fb-btn.left div {
+  border-top-right-radius: 34px;
+  border-bottom-right-radius: 34px;
+  justify-content: flex-end;
+}
+
+.imt-fb-btn.right div {
+  border-top-left-radius: 34px;
+  border-bottom-left-radius: 34px;
+}
+
+.imt-fb-logo-img {
+  width: 20px;
+  height: 20px;
+  margin: 0 10px;
+}
+
+.imt-fb-logo-img-big-bg {
+  width: 28px;
+  height: 28px;
+  margin: 0;
+  background-color: #ed6d8f;
+  border-radius: 50%;
+  margin: 0 5px;
+}
+
+.imt-float-ball-translated {
+  position: absolute;
+  width: 11px;
+  height: 11px;
+  bottom: 4px;
+  right: 4px;
+}
+
+.btn-animate {
+  -webkit-transform: translate3d(0, 0, 0);
+  transform: translate3d(0, 0, 0);
+  -webkit-transition: -webkit-transform ease-out 250ms;
+  transition: -webkit-transform ease-out 250ms;
+  transition: transform ease-out 250ms;
+  transition: transform ease-out 250ms, -webkit-transform ease-out 250ms;
+}
+
+.imt-fb-setting-btn {
+  margin-right: 18px;
+  width: 28px;
+  height: 28px;
+}
+
+.immersive-translate-popup-wrapper {
+  background: var(--background-color);
+  border-radius: 20px;
+  box-shadow: 2px 10px 24px 0px #0e121614;
+  border: none;
+}
+
+.popup-container {
+  border-radius: 20px;
+}
+
+.popup-content {
+  border-radius: 20px 20px 12px 12px;
+}
+.popup-footer {
+  border-radius: 20px;
+}
+
+.imt-fb-close-button {
+  cursor: pointer;
+  position: absolute;
+  left: -10px;
+  bottom: -20px;
+}
+.imt-fb-container.left .imt-fb-close-button {
+  left: auto;
+  right: -10px;
+}
+
+.imt-fb-close-content {
+  padding: 22px;
+  width: 320px;
+  pointer-events: all;
+}
+
+.imt-fb-close-title {
+  font-weight: 500;
+  color: var(--text-black-2);
+}
+
+.imt-fb-close-radio-content {
+  background-color: var(--background-light-green);
+  padding: 8px 20px;
+}
+
+.imt-fb-radio-sel,
+.imt-fb-radio-nor {
+  width: 16px;
+  height: 16px;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.imt-fb-radio-sel {
+  border: 2px solid var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.imt-fb-radio-sel div {
+  width: 8px;
+  height: 8px;
+  border-radius: 4px;
+  background-color: var(--primary);
+}
+
+.imt-fb-radio-nor {
+  border: 2px solid var(--input-border-strong);
+}
+
+.imt-fb-primary-btn {
+  background-color: var(--primary);
+  width: 72px;
+  height: 32px;
+  color: white;
+  border-radius: 8px;
+  text-align: center;
+  line-height: 32px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.imt-fb-default-btn {
+  border: 1px solid var(--primary);
+  width: 72px;
+  height: 32px;
+  border-radius: 8px;
+  color: var(--primary);
+  line-height: 32px;
+  text-align: center;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.imt-fb-guide-container {
+  width: 312px;
+  transform: translateY(-45%);
+}
+
+.imt-fb-guide-bg {
+  position: absolute;
+  left: 30px;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  z-index: -1;
+  height: 100%;
+  width: 90%;
+}
+
+.imt-fb-guide-bg.left {
+  transform: scaleX(-1);
+}
+
+.imt-fb-guide-content {
+  margin: 16px -30px 80px 0px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.imt-fb-guide-content.left {
+  margin: 16px 21px 60px 32px;
+}
+
+.imt-fb-guide-img {
+  width: 220px;
+  height: 112px;
+}
+
+.imt-fb-guide-message {
+  font-size: 14px;
+  line-height: 28px;
+  color: #333333;
+  white-space: pre-wrap;
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.imt-manga-guide-message {
+  font-size: 16px;
+  line-height: 24px;
+  color: #333333;
+  text-align: center;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.imt-fb-guide-button {
+  margin-top: 16px;
+  line-height: 40px;
+  height: 40px;
+  padding: 0 20px;
+  width: unset;
+}
+
+.imt-fb-side {
+  border-radius: 50%;
+  cursor: pointer;
+  pointer-events: all;
+  position: relative;
+}
+
+.imt-fb-side {
+  margin: 10px 0;
+}
+
+.imt-fb-side::before,
+.imt-manga-button::before,
+.imt-fb-round-button::before {
+  content: "";
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  bottom: 2px;
+  left: 2px;
+  border-radius: 50%;
+  background-color: transparent;
+  transition: background-color 0.15s ease;
+}
+
+.imt-fb-side:hover::before,
+.imt-manga-button:hover::before,
+.imt-fb-round-button:hover::before {
+  background-color: var(--float-ball-more-button-hover-color);
+}
+
+.imt-fb-new-badge {
+  width: 26px;
+  height: 14px;
+  padding: 3px;
+  background-color: #f53f3f;
+  border-radius: 4px;
+  position: absolute;
+  top: -5px;
+  right: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.imt-fb-side * {
+  pointer-events: all;
+}
+
+.imt-fb-pin-icon {
+  position: absolute;
+  left: -16px;
+  bottom: -12px;
+  opacity: 0;
+  cursor: pointer;
+}
+.imt-fb-container.left .imt-fb-pin-icon {
+  left: auto;
+  right: -16px;
+}
+
+.imt-fb-side:hover .imt-fb-pin-icon {
+  opacity: 1;
+}
+
+.imt-fb-more-button {
+  width: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+/* Sheet.css */
+.immersive-translate-sheet {
+  position: fixed;
+  transform: translateY(100%);
+  /* Start off screen */
+  left: 0;
+  right: 0;
+  background-color: var(--background-color);
+  transition: transform 0.3s ease-out;
+  /* Smooth slide transition */
+  box-shadow: 0px -2px 10px rgba(0, 0, 0, 0.1);
+  /* Ensure it's above other content */
+  bottom: 0;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+  overflow: hidden;
+}
+
+.immersive-translate-sheet.visible {
+  transform: translateY(0);
+}
+
+.immersive-translate-sheet-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  transition: opacity 0.3s ease-out;
+}
+
+.immersive-translate-sheet-backdrop.visible {
+  opacity: 1;
+}
+
+.popup-container-sheet {
+  max-width: 100vw;
+  width: 100vw;
+}
+
+.imt-no-events svg * {
+  pointer-events: none !important;
+}
+
+.imt-manga-button {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  pointer-events: all;
+  margin: 0 0 10px 0;
+  background-color: var(--float-ball-more-button-background-color);
+  border-radius: 50%;
+  box-shadow: 0 2px 10px 0 rgba(0, 0, 0, 0.08);
+  right: 8px;
+}
+
+.imt-manga-feedback {
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.imt-fb-round-button {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  background: var(--float-ball-more-button-background-color);
+  border-radius: 50%;
+  box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.08);
+  position: relative;
+}
+
+.imt-fb-round-button > svg {
+  z-index: 1;
+}
+
+.imt-fb-upgrade-button {
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.imt-manga-translated {
+  position: absolute;
+  left: 24px;
+  top: 20px;
+}
+
+.imt-float-ball-loading {
+  animation: imt-loading-animation 0.6s infinite linear !important;
+}
+
+.imt-manga-guide-bg {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  z-index: -1;
+  width: 100%;
+  transform: translateY(-50%);
+}
+.imt-manga-guide-content {
+  position: absolute;
+  top: 15px;
+  left: 0;
+  right: 0;
+  margin: 0 40px 0;
+}
+
+.img-manga-guide-button {
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.img-manga-close {
+  position: absolute;
+  bottom: -200px;
+  width: 32px;
+  height: 32px;
+  left: 0;
+  right: 0;
+  margin: auto;
+  cursor: pointer;
+}
+
+.imt-fb-container.dragging .imt-manga-button,
+.imt-fb-container.dragging .btn-animate:not(.imt-fb-btn) {
+  display: none !important;
+}
+
+.imt-fb-container.dragging .imt-fb-btn {
+  border-radius: 50% !important;
+  width: 36px !important;
+  height: 36px !important;
+  display: flex !important;
+  align-items: center !important;
+  cursor: move !important;
+}
+
+.imt-fb-container.dragging .imt-fb-btn div {
+  border-radius: 50% !important;
+  width: 36px !important;
+  height: 36px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 !important;
+}
+
+.imt-fb-container.dragging .imt-fb-btn.left,
+.imt-fb-container.dragging .imt-fb-btn.right {
+  border-radius: 50% !important;
+}
+
+.imt-fb-container.dragging .imt-fb-btn.left div,
+.imt-fb-container.dragging .imt-fb-btn.right div {
+  border-radius: 50% !important;
+}
+
+.imt-fb-container.dragging .imt-fb-logo-img {
+  margin: 0 !important;
+}
+
+.imt-fb-container.dragging .imt-float-ball-translated {
+  right: 2px !important;
+  bottom: 2px !important;
+}
+
+@-webkit-keyframes imt-loading-animation {
+  from {
+    -webkit-transform: rotate(0deg);
+  }
+
+  to {
+    -webkit-transform: rotate(359deg);
+  }
+}
+
+@keyframes imt-loading-animation {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(359deg);
+  }
+}
+
+.imt-fb-icon {
+  color: #666666;
+}
+
+[data-theme="dark"] .imt-fb-icon {
+  color: #b3b3b3;
+}
+
+[data-theme="light"] .imt-fb-icon {
+  color: #666666;
+}
+
+/* 悬浮球设置弹窗样式 */
+.imt-fb-setting-wrapper {
+  border-radius: 12px;
+  box-shadow: 2px 10px 24px 0px rgba(0, 0, 0, 0.06);
+}
+
+.imt-fb-setting-content {
+  padding: 16px;
+  width: 350px;
+  pointer-events: all;
+}
+
+.imt-fb-setting-title {
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--text-black-2);
+}
+
+.imt-fb-setting-preview {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 24px 0;
+}
+
+.imt-fb-preview-wrapper {
+  display: flex;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.imt-fb-preview-item {
+  width: 99px;
+  height: 57px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  position: relative;
+  overflow: hidden;
+}
+
+.imt-fb-preview-item.light {
+  background-color: #f3f5f6;
+  border-top-left-radius: 12px;
+  border-bottom-left-radius: 12px;
+}
+
+.imt-fb-preview-item.dark {
+  background-color: #444;
+  border-top-right-radius: 12px;
+  border-bottom-right-radius: 12px;
+}
+
+.imt-fb-preview-ball {
+  height: 36px;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.08);
+  transition: all 0.2s ease;
+}
+
+.imt-fb-preview-ball.light {
+  background-color: #fff;
+  border-top-left-radius: 36px;
+  border-bottom-left-radius: 36px;
+}
+
+.imt-fb-preview-ball.dark {
+  background-color: #111;
+  border-top-left-radius: 36px;
+  border-bottom-left-radius: 36px;
+}
+
+.imt-fb-preview-ball.full {
+  width: 41px;
+  justify-content: center;
+}
+
+.imt-fb-preview-ball.mini {
+  width: 41px;
+  justify-content: center;
+  transform: translateX(21px);
+}
+
+.imt-fb-preview-ball .imt-fb-preview-logo {
+  flex-shrink: 0;
+}
+
+/* 选项区域 */
+.imt-fb-setting-options {
+  margin-top: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.imt-fb-setting-option-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 4px;
+}
+
+.imt-fb-setting-option-label {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21px;
+  color: var(--text-black-2);
+}
+
+/* Toggle 开关样式 */
+.imt-fb-toggle {
+  width: 30px;
+  height: 18px;
+  background-color: var(--switch-background-color);
+  border-radius: 24px;
+  position: relative;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  flex-shrink: 0;
+}
+
+.imt-fb-toggle.checked {
+  background-color: var(--primary);
+}
+
+.imt-fb-toggle.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.imt-fb-toggle-thumb {
+  width: 14px;
+  height: 14px;
+  background-color: var(--switch-color);
+  border-radius: 50%;
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  transition: transform 0.2s ease;
+  box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.08);
+}
+
+.imt-fb-toggle.checked .imt-fb-toggle-thumb {
+  transform: translateX(12px);
+}
+
+.imt-fb-setting-hide-options {
+  background-color: var(--background-light-green);
+  padding: 8px 20px;
+  border-radius: 8px;
+  margin-top: 8px;
+}
+
+.imt-fb-setting-save-btn {
+  background-color: var(--primary);
+  color: white;
+  border-radius: 8px;
+  text-align: center;
+  line-height: 45px;
+  height: 45px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 16px;
+  transition: opacity 0.2s ease;
+}
+
+.imt-fb-setting-save-btn:hover {
+  opacity: 0.9;
+}
+
+.imt-fb-setting-save-btn:active {
+  opacity: 0.8;
+}
+</style><div id="mount" style="display: block;"><div hidden="" id="immersive-translate-popup-overlay" class="immersive-translate-popup-overlay" style="z-index: 2147483647; background-color: rgba(0, 0, 0, 0.5);"><div class="immersive-translate-popup-wrapper" style="position: fixed; top: 50%; left: 50%; transform: translateX(-50%) translateY(-50%);"></div></div></div></template></div></html>
